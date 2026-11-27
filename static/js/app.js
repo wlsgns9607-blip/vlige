@@ -1641,8 +1641,14 @@
     if (!form || !input) return;
 
     function normalizeDate(raw) {
-      if (!raw) return '2024-11-04';
+      if (!raw) return '2024-11-22';
       const s = String(raw).trim().toLowerCase();
+      if (s.includes('11-22') || s.includes('1122') || s.includes('11/22') || s.includes('11.22') ||
+        s === '22' || s.endsWith('-22') || s.endsWith('.22') || s.endsWith('/22') ||
+        (s.includes('현대') && s.includes('흥국')) || (s.includes('흥국') && s.includes('현대')) ||
+        s.includes('배유나') || s.includes('정윤주')) {
+        return '2024-11-22';
+      }
       if (s.includes('11-16') || s.includes('1116') || s.includes('11/16') || s.includes('11.16') ||
         s === '16' || s.endsWith('-16') || s.endsWith('.16') || s.endsWith('/16') ||
         (s.includes('현대') && s.includes('도로'))) {
@@ -1693,7 +1699,20 @@
       const d = new Date(dateVal + 'T00:00:00');
       const dayName = isNaN(d.getTime()) ? '월' : DAYS[d.getDay()];
 
-      if (dateVal.includes('11-16')) {
+      if (dateVal.includes('11-22')) {
+        switchMatch(dateVal);
+        if (display) {
+          display.innerHTML = `
+            <span class="match-badge active-match" style="background:rgba(0,45,98,0.25);border-color:#002D62;">
+              <i class="dot-live" style="background:#002D62;"></i> <b id="matchDateText">2024년 11월 22일 (${dayName})</b> 19:00
+            </span>
+            <span class="match-venue" id="matchVenueText">수원실내체육관 · 정규리그 (현대건설 3:0 완승)</span>
+          `;
+        }
+        setCaster('📅 경기 날짜 선택', ['#2024-11-22', '#현대건설', '#흥국생명'],
+          '11월 22일 [현대건설 vs 흥국생명] 정규리그 전술 분석 데이터가 선택되었습니다. 현대건설 3:0 셧아웃 완승, 배유나 블로킹 6득점 및 메가 18득점·조던 15득점·3세트 28:26 듀스 접전을 분석할 수 있습니다.',
+          new Set(), false);
+      } else if (dateVal.includes('11-16')) {
         switchMatch(dateVal);
         if (display) {
           display.innerHTML = `
@@ -1768,23 +1787,23 @@
             <span class="match-venue" style="color:var(--accent);">
               등록 경기 없음 · 
               <button type="button" class="btn btn-date-submit" style="padding:2px 7px;font-size:11px;" id="btnResetDate">
-                11.04(화) 흥국생명전
+                11.22(금) 현대-흥국전
               </button>
             </span>
           `;
           $('btnResetDate')?.addEventListener('click', () => {
-            applyDate('2024-11-04');
+            applyDate('2024-11-22');
           });
         }
         setCaster('📅 경기 안내', [`#${dateVal}`, `#${dayName}요일`],
-          `선택하신 ${formatted}에는 등록된 경기 데이터가 없습니다. 상단의 11.03(기업은행전), 11.04(흥국생명전), 11.07(현대건설전), 11.08(도로공사전), 또는 11.16(현대-도로전)을 선택해 주세요.`,
+          `선택하신 ${formatted}에는 등록된 경기 데이터가 없습니다. 상단의 11.03(기업은행전), 11.04(흥국생명전), 11.07(현대건설전), 11.08(도로공사전), 11.16(현대-도로전), 또는 11.22(현대-흥국전)을 선택해 주세요.`,
           new Set(), false);
       }
     };
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      applyDate(input.value);
+      applyDate(input.value || select?.value);
     });
     input.addEventListener('change', () => {
       applyDate(input.value);
