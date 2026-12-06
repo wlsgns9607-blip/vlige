@@ -242,7 +242,8 @@
     const ohf = front.includes('OH1') ? 'OH1' : 'OH2';
     const mbf = front.includes('MB1') ? 'MB1' : 'MB2';
     const m = {
-      S: 'S', OP: 'OP', L: 'L', OHF: ohf, OHB: ohf === 'OH1' ? 'OH2' : 'OH1',
+      S: 'S', OP: 'OP', L: 'L', OH1: 'OH1', OH2: 'OH2', MB1: 'MB1', MB2: 'MB2',
+      OHF: ohf, OHB: ohf === 'OH1' ? 'OH2' : 'OH1',
       MBF: mbf, MBB: mbf === 'MB1' ? 'MB2' : 'MB1',
     };
     for (let z = 1; z <= 6; z++) m['Z' + z] = r[z - 1] === m.MBB ? 'L' : r[z - 1];

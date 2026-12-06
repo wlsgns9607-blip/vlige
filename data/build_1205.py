@@ -217,7 +217,7 @@ def parse_rallies() -> List[Dict[str, Any]]:
 
 
 def build_scenarios(rallies: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """정지윤 선수 득점 랠리만 시뮬레이션 시나리오로 생성한다."""
+    """정지윤 선수 득점 랠리(공격/블로킹/서브)만 실제 플레이 유형에 맞춰 시뮬레이션 시나리오로 생성한다."""
     scenarios: List[Dict[str, Any]] = []
     sid = 1
     for r in rallies:
@@ -227,46 +227,120 @@ def build_scenarios(rallies: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         set_no = r["set_no"]
         action_txt = last_ev["a"]
         sh, sa = r["score_home"], r["score_away"]
-        scenarios.append({
-            "id": sid,
-            "set_no": set_no,
-            "code": f"SET{set_no}_JJY_{sid}",
-            "title": f"🔥 [{set_no}세트 정지윤] {action_txt} ({sh}:{sa})",
-            "subtitle": f"{set_no}세트 {sh}:{sa} | " + " → ".join(f"{e['n']} {e['a']}" for e in r["events"][-3:]),
-            "attack_team": "HDEC",
-            "sort_order": sid - 1,
-            "phases": [
+        chain = " → ".join(f"{e['n']} {e['a']}" for e in r["events"][-4:])
+
+        if "블록킹" in action_txt or "블로킹" in action_txt:
+            phases = [
                 {
-                    "name": "수비 & 세트 연결",
-                    "dur": 1200,
+                    "name": "상대 공격 전개 & 블로킹 위치 이동",
+                    "dur": 1100,
                     "moves": [
-                        {"who": "atk.S", "to": [25, 48], "delay": 0, "end": 0.45},
-                        {"who": "atk.OH1", "to": [75, 22], "delay": 0.1, "end": 0.85, "trail": True},
-                        {"who": "def.MB1", "to": [18, 45], "delay": 0.2, "end": 0.9},
+                        {"who": "def.S", "to": [75, 45], "delay": 0, "end": 0.45},
+                        {"who": "def.OHF", "to": [80, 22], "delay": 0.1, "end": 0.85, "trail": True},
+                        {"who": "atk.OH1", "to": [86, 22], "delay": 0.15, "end": 0.9, "trail": True},
+                        {"who": "atk.MBF", "to": [86, 36], "delay": 0.2, "end": 0.9},
                     ],
                     "ball": [
-                        {"from": ["def", 80, 25], "to": ["atk", 25, 48], "h": 22, "delay": 0, "end": 0.48},
-                        {"from": ["atk", 25, 48], "to": ["atk", 80, 55], "h": 20, "delay": 0.5, "end": 1.0},
+                        {"from": ["def", 25, 50], "to": ["def", 75, 45], "h": 18, "delay": 0, "end": 0.45},
+                        {"from": ["def", 75, 45], "to": ["def", 80, 22], "h": 20, "delay": 0.48, "end": 0.95},
                     ],
-                    "focus": "atk.S",
-                    "tags": [f"#{set_no}세트", "#정지윤득점", f"#{sh}대{sa}"],
-                    "text": f"{set_no}세트 {sh}:{sa} 상황에서 수비 후 정지윤에게 공격/블로킹 찬스가 연결됩니다.",
+                    "focus": "atk.OH1",
+                    "tags": [f"#{set_no}세트", "#정지윤블로킹", f"#{sh}대{sa}"],
+                    "text": f"{set_no}세트 {sh}:{sa} 상황에서 상대 공격을 앞두고 정지윤이 네트 앞으로 블로킹 이동합니다.",
+                },
+                {
+                    "name": action_txt,
+                    "dur": 1100,
+                    "moves": [
+                        {"who": "atk.OH1", "to": [88, 22], "delay": 0, "end": 0.45, "trail": True},
+                        {"who": "def.L", "to": [55, 32], "delay": 0.2, "end": 0.85},
+                    ],
+                    "ball": [
+                        {"from": ["def", 80, 22], "to": ["atk", 88, 22], "h": 10, "delay": 0, "end": 0.35},
+                        {"from": ["atk", 88, 22], "to": ["def", 45, 28], "h": 14, "delay": 0.38, "end": 0.95},
+                    ],
+                    "focus": "atk.OH1",
+                    "tags": [f"#{set_no}세트", "#블로킹득점"],
+                    "text": f"{action_txt}! 정지윤의 완벽한 셧아웃 블로킹 득점 ({sh}:{sa})",
+                },
+            ]
+        elif "서브" in action_txt:
+            phases = [
+                {
+                    "name": "서브 준비 & 토스",
+                    "dur": 1000,
+                    "moves": [
+                        {"who": "atk.OH1", "to": [-6, 22], "delay": 0, "end": 0.7, "trail": True},
+                        {"who": "def.L", "to": [28, 55], "delay": 0.1, "end": 0.8},
+                        {"who": "def.OHB", "to": [24, 22], "delay": 0.1, "end": 0.8},
+                    ],
+                    "ball": [
+                        {"from": ["atk", -6, 22], "to": ["atk", -4, 22], "h": 12, "delay": 0.5, "end": 0.95},
+                    ],
+                    "focus": "atk.OH1",
+                    "tags": [f"#{set_no}세트", "#정지윤서브", f"#{sh}대{sa}"],
+                    "text": f"{set_no}세트 {sh}:{sa} 상황에서 정지윤이 서브 라인에 섭니다.",
                 },
                 {
                     "name": action_txt,
                     "dur": 1200,
                     "moves": [
-                        {"who": "atk.OH1", "to": [86, 30], "delay": 0, "end": 0.4, "trail": True},
-                        {"who": "def.OH2", "to": [72, 62], "delay": 0.2, "end": 0.8},
+                        {"who": "atk.OH1", "to": [8, 24], "delay": 0, "end": 0.5, "trail": True},
+                        {"who": "def.OHB", "to": [22, 68], "delay": 0.3, "end": 0.9},
                     ],
                     "ball": [
-                        {"from": ["atk", 80, 55], "to": ["def", 20, 35], "h": 14, "delay": 0, "end": 0.9},
+                        {"from": ["atk", -4, 22], "to": ["def", 18, 68], "h": 16, "delay": 0, "end": 0.9},
+                    ],
+                    "focus": "atk.OH1",
+                    "tags": [f"#{set_no}세트", "#서브에이스"],
+                    "text": f"{action_txt}! 정지윤의 서브 득점 성공 ({sh}:{sa})",
+                },
+            ]
+        else:
+            phases = [
+                {
+                    "name": "수비 & 김다인 세트 연결",
+                    "dur": 1150,
+                    "moves": [
+                        {"who": "atk.L", "to": [28, 52], "delay": 0, "end": 0.4},
+                        {"who": "atk.S", "to": [72, 46], "delay": 0.05, "end": 0.5, "trail": True},
+                        {"who": "atk.OH1", "to": [76, 18], "delay": 0.15, "end": 0.85, "trail": True},
+                        {"who": "def.MBF", "to": [86, 26], "delay": 0.25, "end": 0.9},
+                    ],
+                    "ball": [
+                        {"from": ["def", 78, 30], "to": ["atk", 28, 52], "h": 20, "delay": 0, "end": 0.42},
+                        {"from": ["atk", 28, 52], "to": ["atk", 72, 46], "h": 18, "delay": 0.45, "end": 0.75},
+                        {"from": ["atk", 72, 46], "to": ["atk", 82, 18], "h": 20, "delay": 0.78, "end": 1.0},
+                    ],
+                    "focus": "atk.S",
+                    "tags": [f"#{set_no}세트", "#정지윤득점", f"#{sh}대{sa}"],
+                    "text": f"{set_no}세트 {sh}:{sa} 상황에서 수비 후 레프트 정지윤에게 토스가 올라갑니다.",
+                },
+                {
+                    "name": action_txt,
+                    "dur": 1150,
+                    "moves": [
+                        {"who": "atk.OH1", "to": [85, 18], "delay": 0, "end": 0.45, "trail": True},
+                        {"who": "def.L", "to": [26, 62], "delay": 0.2, "end": 0.85},
+                    ],
+                    "ball": [
+                        {"from": ["atk", 82, 18], "to": ["def", 20, 62], "h": 14, "delay": 0, "end": 0.9},
                     ],
                     "focus": "atk.OH1",
                     "tags": [f"#{set_no}세트", "#정지윤"],
                     "text": f"{action_txt}! 정지윤 득점 성공 ({sh}:{sa})",
                 },
-            ],
+            ]
+
+        scenarios.append({
+            "id": sid,
+            "set_no": set_no,
+            "code": f"SET{set_no}_JJY_{sid}",
+            "title": f"🔥 [{set_no}세트 정지윤] {action_txt} ({sh}:{sa})",
+            "subtitle": f"{set_no}세트 {sh}:{sa} | {chain}",
+            "attack_team": "HDEC",
+            "sort_order": sid - 1,
+            "phases": phases,
         })
         sid += 1
     return scenarios
