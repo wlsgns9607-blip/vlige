@@ -4,8 +4,9 @@
 - SOOP 3 : 0 한국도로공사 (25:22, 25:22, 25:22 / 총득점 75 : 66)
 """
 import json
+import re
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -111,6 +112,163 @@ def build_player(
     return p
 
 
+PLAYER_MAP: Dict[str, Tuple[int, str, int]] = {
+    # SOOP
+    "이즈쉬에": (801, "SOOP", 16), "박은서": (802, "SOOP", 13), "오드리아나": (803, "SOOP", 2),
+    "고의정": (804, "SOOP", 10), "하혜진": (805, "SOOP", 77), "고예림": (806, "SOOP", 17),
+    "박수빈": (807, "SOOP", 15), "유가람": (808, "SOOP", 21), "전하리": (809, "SOOP", 20),
+    "한다혜": (810, "SOOP", 4), "임주은": (811, "SOOP", 5),
+    # KEC
+    "모마": (401, "KEC", 99), "강소휘": (402, "KEC", 97), "마미": (403, "KEC", 10),
+    "김세빈": (404, "KEC", 11), "김세인": (405, "KEC", 18), "박정아": (406, "KEC", 9),
+    "김다은": (407, "KEC", 3), "유다은": (408, "KEC", 14), "김현지": (409, "KEC", 17),
+    "문정원": (410, "KEC", 12), "이윤정": (411, "KEC", 6), "손혜진": (412, "KEC", 7),
+}
+
+
+def classify_action(line: str) -> Tuple[str, bool]:
+    if "서브" in line:
+        return "serve", ("성공" in line or "에이스" in line)
+    if "리시브" in line:
+        return "receive", ("정확" in line or ("실패" not in line and "아" not in line))
+    if "세트" in line:
+        return "set", ("정확" in line or ("실패" not in line and "오버넷" not in line))
+    if "디그" in line:
+        return "dig", ("실패" not in line and "라인오버" not in line and "기타범실" not in line)
+    if "블록킹" in line or "블로킹" in line:
+        return "block", ("성공" in line or "유효" in line or "어시스트" in line)
+    return "attack", ("성공" in line)
+
+
+def parse_rallies() -> List[Dict[str, Any]]:
+    raw_path = ROOT / "data" / "raw_1129_sets123.txt"
+    if not raw_path.exists():
+        return []
+    text = raw_path.read_text(encoding="utf-8")
+    rallies: List[Dict[str, Any]] = []
+    rid = 1
+    for set_no in (1, 2, 3):
+        m = re.search(rf"{set_no}세트 경기종료(.*?){set_no}세트 경기시작", text, re.S)
+        if not m:
+            continue
+        lines = [ln.strip() for ln in m.group(1).splitlines() if ln.strip()]
+        blocks: List[List[str]] = []
+        cur: List[str] = []
+        for ln in lines:
+            if ln == "POINT!":
+                if cur:
+                    blocks.append(cur)
+                cur = []
+            else:
+                cur.append(ln)
+        if cur:
+            blocks.append(cur)
+
+        prev_soop, prev_kec = 0, 0
+        rally_no = 0
+        for blk in reversed(blocks):
+            scores = [int(x.split(":")[1]) for x in blk if x.startswith("현재 점수:")]
+            events: List[Dict[str, Any]] = []
+            for ln in reversed(blk):
+                if ln.startswith("현재 점수:") or ln in ("팀득점", "팀실점", "타임") or ln.startswith("IN") or ln.startswith("OUT") or ln.endswith("IN") or ln.endswith("OUT") or ln.isdigit():
+                    continue
+                for pname, (pid, team, num) in PLAYER_MAP.items():
+                    if pname in ln:
+                        cat, ok = classify_action(ln)
+                        events.append({"t": team, "n": pname, "num": num, "a": ln, "c": cat, "ok": ok, "pid": pid})
+                        break
+            if not events:
+                continue
+            rally_no += 1
+            last_ev = events[-1]
+            scorer = last_ev["t"] if last_ev["ok"] else ("KEC" if last_ev["t"] == "SOOP" else "SOOP")
+            if scorer == "SOOP":
+                prev_soop += 1
+            else:
+                prev_kec += 1
+            if len(scores) >= 2:
+                if scorer == "SOOP":
+                    prev_soop = max(prev_soop, scores[0])
+                else:
+                    prev_kec = max(prev_kec, scores[-1])
+            srv_ev = next((e for e in events if e["c"] == "serve"), events[0])
+            cause = "serve" if last_ev["c"] == "serve" and last_ev["ok"] else ("block" if last_ev["c"] == "block" and last_ev["ok"] else ("error" if not last_ev["ok"] else "kill"))
+            rallies.append({
+                "id": rid,
+                "set_no": set_no,
+                "rally_no": rally_no,
+                "scorer": scorer,
+                "server": srv_ev["n"],
+                "server_team": srv_ev["t"],
+                "cause": cause,
+                "score_soop": prev_soop,
+                "score_kec": prev_kec,
+                "score_home": prev_soop,
+                "score_away": prev_kec,
+                "score": {"SOOP": prev_soop, "KEC": prev_kec},
+                "landing": [85, 25] if scorer == "SOOP" else [15, 25],
+                "events": events,
+            })
+            rid += 1
+    return rallies
+
+
+def build_scenarios(rallies: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """박은서 선수 득점 랠리만 시뮬레이션 시나리오로 생성한다."""
+    scenarios: List[Dict[str, Any]] = []
+    sid = 1
+    for r in rallies:
+        last_ev = r["events"][-1]
+        if not (r["scorer"] == "SOOP" and last_ev["n"] == "박은서" and last_ev["ok"]):
+            continue
+        set_no = r["set_no"]
+        action_txt = last_ev["a"]
+        sh, sa = r["score_home"], r["score_away"]
+        scenarios.append({
+            "id": sid,
+            "set_no": set_no,
+            "code": f"SET{set_no}_PES_{sid}",
+            "title": f"🔥 [{set_no}세트 박은서] {action_txt} ({sh}:{sa})",
+            "subtitle": f"{set_no}세트 {sh}:{sa} | " + " → ".join(f"{e['n']} {e['a']}" for e in r["events"][-3:]),
+            "attack_team": "SOOP",
+            "sort_order": sid - 1,
+            "phases": [
+                {
+                    "name": "수비 & 세트 연결",
+                    "dur": 1200,
+                    "moves": [
+                        {"who": "atk.S", "to": [25, 48], "delay": 0, "end": 0.45},
+                        {"who": "atk.OH1", "to": [75, 22], "delay": 0.1, "end": 0.85, "trail": True},
+                        {"who": "def.MB1", "to": [18, 45], "delay": 0.2, "end": 0.9},
+                    ],
+                    "ball": [
+                        {"from": ["def", 80, 25], "to": ["atk", 25, 48], "h": 22, "delay": 0, "end": 0.48},
+                        {"from": ["atk", 25, 48], "to": ["atk", 80, 55], "h": 20, "delay": 0.5, "end": 1.0},
+                    ],
+                    "focus": "atk.S",
+                    "tags": [f"#{set_no}세트", "#박은서득점", f"#{sh}대{sa}"],
+                    "text": f"{set_no}세트 {sh}:{sa} 상황에서 수비 후 박은서에게 공격/블로킹 찬스가 연결됩니다.",
+                },
+                {
+                    "name": action_txt,
+                    "dur": 1200,
+                    "moves": [
+                        {"who": "atk.OH1", "to": [86, 30], "delay": 0, "end": 0.4, "trail": True},
+                        {"who": "def.OH2", "to": [72, 62], "delay": 0.2, "end": 0.8},
+                    ],
+                    "ball": [
+                        {"from": ["atk", 80, 55], "to": ["def", 20, 35], "h": 14, "delay": 0, "end": 0.9},
+                    ],
+                    "focus": "atk.OH1",
+                    "tags": [f"#{set_no}세트", "#박은서"],
+                    "text": f"{action_txt}! 박은서 득점 성공 ({sh}:{sa})",
+                },
+            ],
+        })
+        sid += 1
+    return scenarios
+
+
 def main() -> None:
     players: List[Dict[str, Any]] = [
         # SOOP (홈, SOOP)
@@ -155,6 +313,7 @@ def main() -> None:
         build_player(417, "KEC", "이수연", "S", 19, 0, 0, (0, 0), None, None, (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), 0),
     ]
 
+    rallies = parse_rallies()
     data = {
         "match_info": {
             "date": "2024-11-29",
@@ -260,8 +419,8 @@ def main() -> None:
             ],
         },
         "set_stats": [],
-        "rallies": [],
-        "scenarios": [],
+        "rallies": rallies,
+        "scenarios": build_scenarios(rallies),
     }
 
     out_path = ROOT / "js" / "data_1129.js"
