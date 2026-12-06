@@ -724,7 +724,7 @@ window.BOOTSTRAP_1122 = {
       "HKL": {
         "S": 114,
         "OH1": 102,
-        "OH2": 108,
+        "OH2": 103,
         "OP": 101,
         "MB1": 104,
         "MB2": 106,
@@ -963,21 +963,401 @@ window.BOOTSTRAP_1122 = {
       "set_no": 2,
       "player_id": 202,
       "att_made": 6,
-      "att_tried": 12,
+      "att_tried": 9,
       "srv_made": 1,
       "srv_tried": 2,
       "blk_made": 0,
-      "blk_tried": 2,
+      "blk_tried": 5,
       "dig_made": 1,
       "dig_tried": 1,
-      "rcv_made": 1,
-      "rcv_tried": 3,
-      "set_made": 1,
-      "set_tried": 1,
-      "errors": 1,
+      "rcv_made": 0,
+      "rcv_tried": 2,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 3,
       "points": 7,
       "blk_assist": 0,
-      "comment": "2세트 조던 7득점 맹폭격"
+      "comment": "2세트 조던 7득점(공격 6/9, 서브 1) 맹폭격으로 초반~중반 흐름 장악"
+    },
+    {
+      "set_no": 2,
+      "player_id": 101,
+      "att_made": 5,
+      "att_tried": 18,
+      "srv_made": 0,
+      "srv_tried": 3,
+      "blk_made": 0,
+      "blk_tried": 2,
+      "dig_made": 0,
+      "dig_tried": 1,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 3,
+      "errors": 3,
+      "points": 5,
+      "blk_assist": 0,
+      "comment": "2세트 킨델란 공격 5득점(5/18)으로 분전"
+    },
+    {
+      "set_no": 2,
+      "player_id": 201,
+      "att_made": 3,
+      "att_tried": 10,
+      "srv_made": 0,
+      "srv_tried": 4,
+      "blk_made": 2,
+      "blk_tried": 2,
+      "dig_made": 4,
+      "dig_tried": 5,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 1,
+      "points": 5,
+      "blk_assist": 1,
+      "comment": "2세트 메가 5득점(공격 3, 블로킹 2) & 디그 4개로 공수 활약"
+    },
+    {
+      "set_no": 2,
+      "player_id": 205,
+      "att_made": 0,
+      "att_tried": 4,
+      "srv_made": 0,
+      "srv_tried": 4,
+      "blk_made": 3,
+      "blk_tried": 5,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 1,
+      "rcv_tried": 1,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 1,
+      "points": 3,
+      "blk_assist": 2,
+      "comment": "2세트 김희진 블로킹 3개(15:6, 25:17 세트 포인트 끝내기 포함) 폭발"
+    },
+    {
+      "set_no": 2,
+      "player_id": 104,
+      "att_made": 1,
+      "att_tried": 3,
+      "srv_made": 0,
+      "srv_tried": 4,
+      "blk_made": 1,
+      "blk_tried": 2,
+      "dig_made": 0,
+      "dig_tried": 0,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 1,
+      "errors": 0,
+      "points": 2,
+      "blk_assist": 0,
+      "comment": "2세트 정호영 속공 1·블로킹 1로 2득점"
+    },
+    {
+      "set_no": 2,
+      "player_id": 114,
+      "att_made": 1,
+      "att_tried": 1,
+      "srv_made": 1,
+      "srv_tried": 2,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 4,
+      "set_tried": 19,
+      "errors": 1,
+      "points": 2,
+      "blk_assist": 0,
+      "comment": "2세트 박혜진 서브 에이스 1·오픈 1 포함 2득점"
+    },
+    {
+      "set_no": 2,
+      "player_id": 116,
+      "att_made": 2,
+      "att_tried": 8,
+      "srv_made": 0,
+      "srv_tried": 2,
+      "blk_made": 0,
+      "blk_tried": 2,
+      "dig_made": 0,
+      "dig_tried": 1,
+      "rcv_made": 3,
+      "rcv_tried": 6,
+      "set_made": 0,
+      "set_tried": 1,
+      "errors": 0,
+      "points": 2,
+      "blk_assist": 0,
+      "comment": "2세트 교체 투입된 김다은 퀵오픈 2득점"
+    },
+    {
+      "set_no": 2,
+      "player_id": 206,
+      "att_made": 1,
+      "att_tried": 2,
+      "srv_made": 0,
+      "srv_tried": 5,
+      "blk_made": 1,
+      "blk_tried": 2,
+      "dig_made": 3,
+      "dig_tried": 5,
+      "rcv_made": 3,
+      "rcv_tried": 6,
+      "set_made": 1,
+      "set_tried": 3,
+      "errors": 0,
+      "points": 2,
+      "blk_assist": 0,
+      "comment": "2세트 이예림 2득점(퀵오픈 1, 블로킹 1) 및 리시브·디그 안정 기여"
+    },
+    {
+      "set_no": 2,
+      "player_id": 215,
+      "att_made": 1,
+      "att_tried": 4,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 1,
+      "blk_tried": 3,
+      "dig_made": 1,
+      "dig_tried": 1,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 0,
+      "points": 2,
+      "blk_assist": 0,
+      "comment": "2세트 정지윤 교체 투입 후 2득점(22:14 블로킹, 23:14 23구 대접전 퀵오픈) 쐐기"
+    },
+    {
+      "set_no": 2,
+      "player_id": 106,
+      "att_made": 0,
+      "att_tried": 1,
+      "srv_made": 0,
+      "srv_tried": 2,
+      "blk_made": 1,
+      "blk_tried": 5,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 0,
+      "points": 1,
+      "blk_assist": 0,
+      "comment": "2세트 1득점, 블로킹 1, 디그 2/2"
+    },
+    {
+      "set_no": 2,
+      "player_id": 208,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 5,
+      "blk_made": 1,
+      "blk_tried": 3,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 1,
+      "errors": 0,
+      "points": 1,
+      "blk_assist": 1,
+      "comment": "2세트 배유나 블로킹 1개(7:3) 및 디그 2개로 중앙 수비 견고"
+    },
+    {
+      "set_no": 2,
+      "player_id": 102,
+      "att_made": 0,
+      "att_tried": 6,
+      "srv_made": 0,
+      "srv_tried": 2,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 3,
+      "dig_tried": 4,
+      "rcv_made": 1,
+      "rcv_tried": 8,
+      "set_made": 0,
+      "set_tried": 1,
+      "errors": 1,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 3/4, 리시브 정확 1/8"
+    },
+    {
+      "set_no": 2,
+      "player_id": 103,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 2,
+      "blk_made": 0,
+      "blk_tried": 1,
+      "dig_made": 2,
+      "dig_tried": 3,
+      "rcv_made": 1,
+      "rcv_tried": 5,
+      "set_made": 0,
+      "set_tried": 2,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 2/3, 리시브 정확 1/5"
+    },
+    {
+      "set_no": 2,
+      "player_id": 105,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 0,
+      "blk_tried": 1,
+      "dig_made": 0,
+      "dig_tried": 0,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 4,
+      "set_tried": 11,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 2,
+      "comment": "2세트 세트 4/11"
+    },
+    {
+      "set_no": 2,
+      "player_id": 110,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 5,
+      "dig_tried": 6,
+      "rcv_made": 2,
+      "rcv_tried": 5,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 5/6, 리시브 정확 2/5"
+    },
+    {
+      "set_no": 2,
+      "player_id": 113,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 2/2"
+    },
+    {
+      "set_no": 2,
+      "player_id": 203,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 1,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 0,
+      "dig_tried": 0,
+      "rcv_made": 1,
+      "rcv_tried": 3,
+      "set_made": 0,
+      "set_tried": 0,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 리시브 정확 1/3"
+    },
+    {
+      "set_no": 2,
+      "player_id": 207,
+      "att_made": 0,
+      "att_tried": 1,
+      "srv_made": 0,
+      "srv_tried": 4,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 1,
+      "dig_tried": 1,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 9,
+      "set_tried": 23,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 2,
+      "comment": "2세트 김다인 세트 9/23 정확 조율로 팀 공격 리드"
+    },
+    {
+      "set_no": 2,
+      "player_id": 210,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 3,
+      "dig_tried": 4,
+      "rcv_made": 0,
+      "rcv_tried": 0,
+      "set_made": 0,
+      "set_tried": 2,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 3/4"
+    },
+    {
+      "set_no": 2,
+      "player_id": 211,
+      "att_made": 0,
+      "att_tried": 0,
+      "srv_made": 0,
+      "srv_tried": 0,
+      "blk_made": 0,
+      "blk_tried": 0,
+      "dig_made": 2,
+      "dig_tried": 2,
+      "rcv_made": 2,
+      "rcv_tried": 2,
+      "set_made": 1,
+      "set_tried": 2,
+      "errors": 0,
+      "points": 0,
+      "blk_assist": 0,
+      "comment": "2세트 디그 2/2, 리시브 정확 2/2, 세트 1/2"
     },
     {
       "set_no": 3,
@@ -3662,186 +4042,388 @@ window.BOOTSTRAP_1122 = {
       "set_no": 2,
       "rally_no": 1,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "이예림",
       "server_team": "HDEC",
       "cause": "kill",
       "score_hdec": 1,
-      "score_hkl": 1,
+      "score_hkl": 0,
       "score_home": 1,
-      "score_away": 1,
+      "score_away": 0,
       "score": {
         "HDEC": 1,
-        "HKL": 1
+        "HKL": 0
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 7,
       "events": [
         {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1이예림 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 206
         },
         {
+          "n": "표승주",
+          "num": 19,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "19표승주 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 103
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트",
           "c": "set",
-          "ok": true,
+          "ok": false,
           "pid": 114
         },
         {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김연견",
+          "num": 8,
           "t": "HDEC",
+          "a": "8김연견 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 210
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 206
+        },
+        {
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
+          "t": "HDEC",
+          "a": "조던 오픈 성공",
           "c": "attack",
           "ok": true,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 206}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 103}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 210}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 206}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 46,
       "set_no": 2,
       "rally_no": 2,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "이예림",
       "server_team": "HDEC",
-      "cause": "kill",
+      "cause": "blockkill",
       "score_hdec": 2,
-      "score_hkl": 1,
+      "score_hkl": 0,
       "score_home": 2,
-      "score_away": 1,
+      "score_away": 0,
       "score": {
         "HDEC": 2,
-        "HKL": 1
+        "HKL": 0
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 12,
       "events": [
         {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 110
+        },
+        {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1이예림 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 201
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "15김희진 속공",
           "c": "attack",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 블록킹",
+          "c": "block",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 디그",
+          "c": "dig",
           "ok": true,
-          "pid": 202
+          "pid": 206
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 106
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "김희진 블록킹 성공",
+          "c": "block",
+          "ok": true,
+          "pid": 205
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 110}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 206}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 103}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 201}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 속공\", \"c\": \"attack\", \"ok\": false, \"pid\": 205}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 블록킹\", \"c\": \"block\", \"ok\": false, \"pid\": 101}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 206}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 106}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"김희진 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 205}]"
     },
     {
       "id": 47,
       "set_no": 2,
       "rally_no": 3,
-      "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
+      "scorer": "HDEC",
+      "server": "이예림",
+      "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 1,
-      "score_hkl": 3,
-      "score_home": 1,
-      "score_away": 3,
+      "score_hdec": 3,
+      "score_hkl": 0,
+      "score_home": 3,
+      "score_away": 0,
       "score": {
-        "HDEC": 1,
-        "HKL": 3
+        "HDEC": 3,
+        "HKL": 0
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 7,
       "events": [
         {
-          "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
           "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
         },
         {
+          "n": "김연견",
+          "num": 8,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "8김연견 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 210
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "메가 백어택 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 206}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 103}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 210}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"메가 백어택 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 201}]"
     },
     {
       "id": 48,
       "set_no": 2,
       "rally_no": 4,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "이예림",
       "server_team": "HDEC",
       "cause": "kill",
+      "score_hdec": 3,
+      "score_hkl": 1,
+      "score_home": 3,
+      "score_away": 1,
+      "score": {
+        "HDEC": 3,
+        "HKL": 1
+      },
+      "landing": [
+        15,
+        75
+      ],
+      "point_idx": 5,
+      "events": [
+        {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 114
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "킨델란 퀵오픈 성공",
+          "c": "attack",
+          "ok": true,
+          "pid": 101
+        }
+      ],
+      "events_json": "[{\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 103}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 206}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"킨델란 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 101}]"
+    },
+    {
+      "id": 49,
+      "set_no": 2,
+      "rally_no": 5,
+      "scorer": "HKL",
+      "server": "표승주",
+      "server_team": "HKL",
+      "cause": "out",
       "score_hdec": 3,
       "score_hkl": 2,
       "score_home": 3,
@@ -3851,401 +4433,732 @@ window.BOOTSTRAP_1122 = {
         "HKL": 2
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 10,
       "events": [
         {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "88메가 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 201
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
-          "c": "set",
+          "t": "HKL",
+          "a": "13박혜진 디그",
+          "c": "dig",
           "ok": true,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
-        }
-      ]
-    },
-    {
-      "id": 49,
-      "set_no": 2,
-      "rally_no": 5,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 3,
-      "score_hkl": 3,
-      "score_home": 3,
-      "score_away": 3,
-      "score": {
-        "HDEC": 3,
-        "HKL": 3
-      },
-      "landing": [
-        86,
-        75
-      ],
-      "events": [
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 103
+        },
         {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "서버",
+          "a": "15김희진 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 205
+        },
+        {
+          "n": "김다인",
           "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "15김희진 속공 아웃",
           "c": "attack",
-          "ok": true,
-          "pid": 202
+          "ok": false,
+          "pid": 205
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 201}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 103}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 114}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 103}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 205}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 속공 아웃\", \"c\": \"attack\", \"ok\": false, \"pid\": 205}]"
     },
     {
       "id": 50,
       "set_no": 2,
       "rally_no": 6,
-      "scorer": "HKL",
-      "server": "박혜진",
+      "scorer": "HDEC",
+      "server": "표승주",
       "server_team": "HKL",
       "cause": "kill",
-      "score_hdec": 3,
-      "score_hkl": 4,
-      "score_home": 3,
-      "score_away": 4,
+      "score_hdec": 4,
+      "score_hkl": 2,
+      "score_home": 4,
+      "score_away": 2,
       "score": {
-        "HDEC": 3,
-        "HKL": 4
+        "HDEC": 4,
+        "HKL": 2
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 4,
       "events": [
         {
+          "n": "표승주",
+          "num": 19,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "19표승주 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
+          "pid": 103
         },
         {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "15김희진 리시브 정확",
           "c": "receive",
           "ok": true,
-          "pid": 211
+          "pid": 205
         },
         {
+          "n": "김다인",
+          "num": 3,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "조던 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 103}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 205}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 51,
       "set_no": 2,
       "rally_no": 7,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "김희진",
       "server_team": "HDEC",
       "cause": "kill",
       "score_hdec": 5,
-      "score_hkl": 3,
+      "score_hkl": 2,
       "score_home": 5,
-      "score_away": 3,
+      "score_away": 2,
       "score": {
         "HDEC": 5,
-        "HKL": 3
+        "HKL": 2
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 19,
       "events": [
         {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 106
+        },
+        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "15김희진 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 205
         },
         {
+          "n": "자스티스",
+          "num": 2,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "2자스티스 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 102
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트",
           "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 202
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 205
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 202
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 디그",
+          "c": "dig",
           "ok": true,
           "pid": 114
         },
         {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "배유나",
+          "num": 10,
           "t": "HDEC",
+          "a": "10배유나 블록킹",
+          "c": "block",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 106
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 201
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 207
+        },
+        {
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
+          "t": "HDEC",
+          "a": "조던 퀵오픈 성공",
           "c": "attack",
           "ok": true,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 106}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 205}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 202}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 205}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 206}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 202}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 114}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 103}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 블록킹\", \"c\": \"block\", \"ok\": false, \"pid\": 208}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 106}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 201}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 52,
       "set_no": 2,
       "rally_no": 8,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "김희진",
       "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 5,
-      "score_hkl": 4,
-      "score_home": 5,
-      "score_away": 4,
+      "score_hdec": 6,
+      "score_hkl": 2,
+      "score_home": 6,
+      "score_away": 2,
       "score": {
-        "HDEC": 5,
-        "HKL": 4
+        "HDEC": 6,
+        "HKL": 2
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 9,
       "events": [
         {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "15김희진 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 205
         },
         {
+          "n": "자스티스",
+          "num": 2,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "2자스티스 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 102
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트",
           "c": "set",
-          "ok": true,
+          "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
+          "t": "HDEC",
+          "a": "21조던 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 202
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 207
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "조던 오픈 성공",
           "c": "attack",
           "ok": true,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 103}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 205}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 202}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 53,
       "set_no": 2,
       "rally_no": 9,
       "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
+      "server": "김희진",
+      "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 5,
-      "score_hkl": 5,
-      "score_home": 5,
-      "score_away": 5,
+      "score_hdec": 6,
+      "score_hkl": 3,
+      "score_home": 6,
+      "score_away": 3,
       "score": {
-        "HDEC": 5,
-        "HKL": 5
+        "HDEC": 6,
+        "HKL": 3
       },
       "landing": [
         15,
-        20
+        75
       ],
+      "point_idx": 15,
       "events": [
         {
+          "n": "김수지",
+          "num": 11,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "11김수지 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 106
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 110
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
           "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
         },
         {
+          "n": "배유나",
+          "num": 10,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
+          "a": "10배유나 유효 블로킹",
+          "c": "block",
           "ok": true,
+          "pid": 208
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
+          "ok": false,
           "pid": 207
         },
         {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 202
+        },
+        {
+          "n": "표승주",
+          "num": 19,
           "t": "HKL",
+          "a": "19표승주 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 103
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 110
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 114
+        },
+        {
           "n": "킨델란",
           "num": 23,
-          "a": "공격 득점",
+          "t": "HKL",
+          "a": "킨델란 퀵오픈 성공",
           "c": "attack",
           "ok": true,
           "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 106}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 205}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 110}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 208}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 202}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 103}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 207}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 110}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"킨델란 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 101}]"
     },
     {
       "id": 54,
       "set_no": 2,
       "rally_no": 10,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 6,
-      "score_hkl": 5,
-      "score_home": 6,
-      "score_away": 5,
+      "server": "김수지",
+      "server_team": "HKL",
+      "cause": "blockkill",
+      "score_hdec": 7,
+      "score_hkl": 3,
+      "score_home": 7,
+      "score_away": 3,
       "score": {
-        "HDEC": 6,
-        "HKL": 5
+        "HDEC": 7,
+        "HKL": 3
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 9,
       "events": [
         {
+          "n": "조던",
+          "num": 21,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "21조던 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 202
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 106
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 202
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 201
         },
         {
+          "n": "김수지",
+          "num": 11,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
+          "a": "11김수지 디그",
+          "c": "dig",
           "ok": true,
+          "pid": 106
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 퀵오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "배유나 블록킹 성공",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 208
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 202}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 106}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 202}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 106}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"배유나 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 208}]"
     },
     {
       "id": 55,
@@ -4254,1187 +5167,1675 @@ window.BOOTSTRAP_1122 = {
       "scorer": "HDEC",
       "server": "김다인",
       "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 7,
-      "score_hkl": 5,
-      "score_home": 7,
-      "score_away": 5,
+      "cause": "blockkill",
+      "score_hdec": 8,
+      "score_hkl": 3,
+      "score_home": 8,
+      "score_away": 3,
       "score": {
-        "HDEC": 7,
-        "HKL": 5
+        "HDEC": 8,
+        "HKL": 3
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 6,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
+          "n": "김다인",
           "num": 3,
-          "a": "서브",
+          "t": "HDEC",
+          "a": "3김다인 블록킹 어시스트",
+          "c": "block",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 서브",
           "c": "serve",
           "ok": false,
           "pid": 207
         },
         {
+          "n": "자스티스",
+          "num": 2,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "2자스티스 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 102
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트",
           "c": "set",
-          "ok": true,
+          "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "메가 블록킹 성공",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 207}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 207}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"메가 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 201}]"
     },
     {
       "id": 56,
       "set_no": 2,
       "rally_no": 12,
       "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
+      "server": "김다인",
+      "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 7,
-      "score_hkl": 6,
-      "score_home": 7,
-      "score_away": 6,
+      "score_hdec": 8,
+      "score_hkl": 4,
+      "score_home": 8,
+      "score_away": 4,
       "score": {
-        "HDEC": 7,
-        "HKL": 6
+        "HDEC": 8,
+        "HKL": 4
       },
       "landing": [
         15,
-        20
+        75
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HKL",
-          "n": "서버",
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 블록킹 어시스트",
+          "c": "block",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "김다인",
           "num": 3,
-          "a": "서브",
+          "t": "HDEC",
+          "a": "3김다인 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
-        },
-        {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
           "pid": 207
         },
         {
+          "n": "표승주",
+          "num": 19,
           "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "a": "19표승주 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 103
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 114
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "정호영 속공 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 104
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 208}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 207}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 103}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 114}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"정호영 속공 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 104}]"
     },
     {
       "id": 57,
       "set_no": 2,
       "rally_no": 13,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 8,
-      "score_hkl": 6,
-      "score_home": 8,
-      "score_away": 6,
+      "server": "킨델란",
+      "server_team": "HKL",
+      "cause": "serve_error",
+      "score_hdec": 9,
+      "score_hkl": 4,
+      "score_home": 9,
+      "score_away": 4,
       "score": {
-        "HDEC": 8,
-        "HKL": 6
+        "HDEC": 9,
+        "HKL": 4
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 2,
       "events": [
         {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1이예림 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 스파이크서브 아웃",
           "c": "serve",
           "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
+          "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 206}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 스파이크서브 아웃\", \"c\": \"serve\", \"ok\": false, \"pid\": 101}]"
     },
     {
       "id": 58,
       "set_no": 2,
       "rally_no": 14,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "조던",
       "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 9,
-      "score_hkl": 6,
-      "score_home": 9,
-      "score_away": 6,
+      "cause": "serveace",
+      "score_hdec": 10,
+      "score_hkl": 4,
+      "score_home": 10,
+      "score_away": 4,
       "score": {
-        "HDEC": 9,
-        "HKL": 6
+        "HDEC": 10,
+        "HKL": 4
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 1,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
-          "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
+          "t": "HDEC",
+          "a": "조던 서브 성공",
+          "c": "serve",
           "ok": true,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 서브 성공\", \"c\": \"serve\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 59,
       "set_no": 2,
       "rally_no": 15,
       "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 8,
-      "score_hkl": 8,
-      "score_home": 8,
-      "score_away": 8,
+      "server": "조던",
+      "server_team": "HDEC",
+      "cause": "serve_error",
+      "score_hdec": 10,
+      "score_hkl": 5,
+      "score_home": 10,
+      "score_away": 5,
       "score": {
-        "HDEC": 8,
-        "HKL": 8
+        "HDEC": 10,
+        "HKL": 5
       },
       "landing": [
         15,
-        20
+        75
       ],
+      "point_idx": 2,
       "events": [
         {
+          "n": "표승주",
+          "num": 19,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "19표승주 리시브 실패",
+          "c": "receive",
+          "ok": false,
+          "pid": 103
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 서브 네트걸림",
           "c": "serve",
           "ok": false,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
-        },
-        {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 101
+          "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 리시브 실패\", \"c\": \"receive\", \"ok\": false, \"pid\": 103}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 서브 네트걸림\", \"c\": \"serve\", \"ok\": false, \"pid\": 202}]"
     },
     {
       "id": 60,
       "set_no": 2,
       "rally_no": 16,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
+      "server": "자스티스",
+      "server_team": "HKL",
       "cause": "kill",
-      "score_hdec": 10,
-      "score_hkl": 7,
-      "score_home": 10,
-      "score_away": 7,
+      "score_hdec": 11,
+      "score_hkl": 5,
+      "score_home": 11,
+      "score_away": 5,
       "score": {
-        "HDEC": 10,
-        "HKL": 7
+        "HDEC": 11,
+        "HKL": 5
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 8,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 서브",
           "c": "serve",
           "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "표승주",
+          "num": 19,
+          "t": "HKL",
+          "a": "19표승주 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 103
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "이영주",
+          "num": 5,
+          "t": "HDEC",
+          "a": "5이영주 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 211
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트 정확",
+          "c": "set",
+          "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "이예림 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 202
+          "pid": 206
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 102}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 206}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 208}, {\"n\": \"표승주\", \"num\": 19, \"t\": \"HKL\", \"a\": \"19표승주 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 103}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 104}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 211}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"이예림 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 206}]"
     },
     {
       "id": 61,
       "set_no": 2,
       "rally_no": 17,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "배유나",
       "server_team": "HDEC",
       "cause": "kill",
       "score_hdec": 11,
-      "score_hkl": 7,
+      "score_hkl": 6,
       "score_home": 11,
-      "score_away": 7,
+      "score_away": 6,
       "score": {
         "HDEC": 11,
-        "HKL": 7
+        "HKL": 6
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 4,
       "events": [
         {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "배유나",
+          "num": 10,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "10배유나 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 208
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "1김다은 리시브 정확",
           "c": "receive",
           "ok": true,
-          "pid": 110
+          "pid": 116
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "t": "HKL",
+          "a": "박혜진 오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 202
+          "pid": 114
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 101}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 208}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 116}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"박혜진 오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 114}]"
     },
     {
       "id": 62,
       "set_no": 2,
       "rally_no": 18,
-      "scorer": "HKL",
-      "server": "박혜진",
+      "scorer": "HDEC",
+      "server": "정호영",
       "server_team": "HKL",
       "cause": "kill",
-      "score_hdec": 10,
-      "score_hkl": 9,
-      "score_home": 10,
-      "score_away": 9,
+      "score_hdec": 12,
+      "score_hkl": 6,
+      "score_home": 12,
+      "score_away": 6,
       "score": {
-        "HDEC": 10,
-        "HKL": 9
+        "HDEC": 12,
+        "HKL": 6
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 4,
       "events": [
         {
+          "n": "정호영",
+          "num": 17,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "17정호영 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
+          "pid": 104
         },
         {
+          "n": "이영주",
+          "num": 5,
           "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "5이영주 리시브 정확",
           "c": "receive",
           "ok": true,
           "pid": 211
         },
         {
+          "n": "김다인",
+          "num": 3,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "메가 시간차 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 104}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 211}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"메가 시간차 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 201}]"
     },
     {
       "id": 63,
       "set_no": 2,
       "rally_no": 19,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "메가",
       "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 12,
-      "score_hkl": 8,
-      "score_home": 12,
-      "score_away": 8,
+      "cause": "blockkill",
+      "score_hdec": 13,
+      "score_hkl": 6,
+      "score_home": 13,
+      "score_away": 6,
       "score": {
-        "HDEC": 12,
-        "HKL": 8
+        "HDEC": 13,
+        "HKL": 6
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 5,
       "events": [
         {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "88메가 스파이크서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 201
         },
         {
+          "n": "자스티스",
+          "num": 2,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "2자스티스 리시브 정확",
           "c": "receive",
           "ok": true,
-          "pid": 110
+          "pid": 102
         },
         {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트",
           "c": "set",
-          "ok": true,
+          "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 백어택",
           "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "이예림 블록킹 성공",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 206
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 스파이크서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 201}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"이예림 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 206}]"
     },
     {
       "id": 64,
       "set_no": 2,
       "rally_no": 20,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "메가",
       "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 12,
-      "score_hkl": 9,
-      "score_home": 12,
-      "score_away": 9,
+      "cause": "out",
+      "score_hdec": 14,
+      "score_hkl": 6,
+      "score_home": 14,
+      "score_away": 6,
       "score": {
-        "HDEC": 12,
-        "HKL": 9
+        "HDEC": 14,
+        "HKL": 6
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 25,
       "events": [
         {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "88메가 서브",
           "c": "serve",
           "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 디그",
+          "c": "dig",
+          "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
+          "n": "김연견",
+          "num": 8,
+          "t": "HDEC",
+          "a": "8김연견 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 210
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "고민지",
           "num": 16,
-          "a": "리시브",
-          "c": "receive",
+          "t": "HKL",
+          "a": "16고민지 디그",
+          "c": "dig",
           "ok": true,
           "pid": 110
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "1김다은 세트",
           "c": "set",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 유효 블로킹",
+          "c": "block",
           "ok": true,
+          "pid": 205
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 202
+        },
+        {
+          "n": "김연견",
+          "num": 8,
+          "t": "HDEC",
+          "a": "8김연견 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 210
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 110
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 퀵오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "김연견",
+          "num": 8,
+          "t": "HDEC",
+          "a": "8김연견 디그",
+          "c": "dig",
           "ok": true,
-          "pid": 202
+          "pid": 210
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 116
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 110
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 114
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 백어택 아웃",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 201}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 207}, {\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 210}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 110}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 116}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 205}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 202}, {\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 210}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 205}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 110}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 210}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 206}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 116}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 110}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 백어택 아웃\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}]"
     },
     {
       "id": 65,
       "set_no": 2,
       "rally_no": 21,
-      "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 12,
-      "score_hkl": 10,
-      "score_home": 12,
-      "score_away": 10,
+      "scorer": "HDEC",
+      "server": "메가",
+      "server_team": "HDEC",
+      "cause": "blockkill",
+      "score_hdec": 15,
+      "score_hkl": 6,
+      "score_home": 15,
+      "score_away": 6,
       "score": {
-        "HDEC": 12,
-        "HKL": 10
+        "HDEC": 15,
+        "HKL": 6
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 11,
       "events": [
         {
-          "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
+          "t": "HKL",
+          "a": "13박혜진 세트",
+          "c": "set",
           "ok": false,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 116
         },
         {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
+          "a": "88메가 디그",
+          "c": "dig",
           "ok": true,
+          "pid": 201
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
+          "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 퀵오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 디그",
+          "c": "dig",
           "ok": true,
-          "pid": 101
+          "pid": 110
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "김희진 블록킹 성공",
+          "c": "block",
+          "ok": true,
+          "pid": 205
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 201}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 114}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 201}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 206}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 110}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 102}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"김희진 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 205}]"
     },
     {
       "id": 66,
       "set_no": 2,
       "rally_no": 22,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "메가",
       "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 14,
-      "score_hkl": 9,
-      "score_home": 14,
-      "score_away": 9,
+      "score_hdec": 15,
+      "score_hkl": 7,
+      "score_home": 15,
+      "score_away": 7,
       "score": {
-        "HDEC": 14,
-        "HKL": 9
+        "HDEC": 15,
+        "HKL": 7
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
+          "n": "김다인",
           "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "t": "HDEC",
+          "a": "3김다인 블록킹 어시스트",
+          "c": "block",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 201
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "세터",
+          "a": "1김다은 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 116
+        },
+        {
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
+          "t": "HKL",
+          "a": "13박혜진 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 114
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "킨델란 백어택 성공",
           "c": "attack",
           "ok": true,
-          "pid": 202
+          "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 201}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 116}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 114}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"킨델란 백어택 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 101}]"
     },
     {
       "id": 67,
       "set_no": 2,
       "rally_no": 23,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 14,
-      "score_hkl": 10,
-      "score_home": 14,
-      "score_away": 10,
+      "scorer": "HKL",
+      "server": "박혜진",
+      "server_team": "HKL",
+      "cause": "serveace",
+      "score_hdec": 15,
+      "score_hkl": 8,
+      "score_home": 15,
+      "score_away": 8,
       "score": {
-        "HDEC": 14,
-        "HKL": 10
+        "HDEC": 15,
+        "HKL": 8
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 2,
       "events": [
         {
+          "n": "김연견",
+          "num": 8,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "a": "8김연견 디그 실패",
+          "c": "dig",
           "ok": false,
-          "pid": 207
+          "pid": 210
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
+          "n": "박혜진",
           "num": 13,
-          "a": "세트",
-          "c": "set",
+          "t": "HKL",
+          "a": "박혜진 스파이크서브 성공",
+          "c": "serve",
           "ok": true,
           "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김연견\", \"num\": 8, \"t\": \"HDEC\", \"a\": \"8김연견 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 210}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"박혜진 스파이크서브 성공\", \"c\": \"serve\", \"ok\": true, \"pid\": 114}]"
     },
     {
       "id": 68,
       "set_no": 2,
       "rally_no": 24,
-      "scorer": "HKL",
+      "scorer": "HDEC",
       "server": "박혜진",
       "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 14,
-      "score_hkl": 11,
-      "score_home": 14,
-      "score_away": 11,
+      "cause": "serve_error",
+      "score_hdec": 16,
+      "score_hkl": 8,
+      "score_home": 16,
+      "score_away": 8,
       "score": {
-        "HDEC": 14,
-        "HKL": 11
+        "HDEC": 16,
+        "HKL": 8
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 2,
       "events": [
         {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 리시브 실패",
+          "c": "receive",
+          "ok": false,
+          "pid": 202
+        },
+        {
+          "n": "박혜진",
+          "num": 13,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "13박혜진 스파이크서브 아웃",
           "c": "serve",
           "ok": false,
           "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
-        },
-        {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 리시브 실패\", \"c\": \"receive\", \"ok\": false, \"pid\": 202}, {\"n\": \"박혜진\", \"num\": 13, \"t\": \"HKL\", \"a\": \"13박혜진 스파이크서브 아웃\", \"c\": \"serve\", \"ok\": false, \"pid\": 114}]"
     },
     {
       "id": 69,
       "set_no": 2,
       "rally_no": 25,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "이예림",
       "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 15,
-      "score_hkl": 11,
-      "score_home": 15,
-      "score_away": 11,
+      "score_hdec": 16,
+      "score_hkl": 9,
+      "score_home": 16,
+      "score_away": 9,
       "score": {
-        "HDEC": 15,
-        "HKL": 11
+        "HDEC": 16,
+        "HKL": 9
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 4,
       "events": [
         {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1이예림 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 206
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "1김다은 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 116
         },
         {
+          "n": "이고은",
+          "num": 6,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "6이고은 세트 정확",
           "c": "set",
           "ok": true,
-          "pid": 114
+          "pid": 105
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "김다은 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 202
+          "pid": 116
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 206}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 116}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 105}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"김다은 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 116}]"
     },
     {
       "id": 70,
       "set_no": 2,
       "rally_no": 26,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
+      "scorer": "HKL",
+      "server": "김다은",
+      "server_team": "HKL",
+      "cause": "out",
       "score_hdec": 16,
-      "score_hkl": 11,
+      "score_hkl": 10,
       "score_home": 16,
-      "score_away": 11,
+      "score_away": 10,
       "score": {
         "HDEC": 16,
-        "HKL": 11
+        "HKL": 10
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 18,
       "events": [
         {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1이예림 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
+          "a": "15김희진 속공",
+          "c": "attack",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 106
+        },
+        {
+          "n": "신연경",
+          "num": 3,
+          "t": "HKL",
+          "a": "3신연경 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 113
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 201
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "신연경",
+          "num": 3,
+          "t": "HKL",
+          "a": "3신연경 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 113
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
+          "t": "HDEC",
+          "a": "21조던 유효 블로킹",
+          "c": "block",
           "ok": true,
           "pid": 202
+        },
+        {
+          "n": "이영주",
+          "num": 5,
+          "t": "HDEC",
+          "a": "5이영주 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 211
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "21조던 퀵오픈 아웃",
+          "c": "attack",
+          "ok": false,
+          "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 206}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 116}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 속공\", \"c\": \"attack\", \"ok\": false, \"pid\": 205}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 106}, {\"n\": \"신연경\", \"num\": 3, \"t\": \"HKL\", \"a\": \"3신연경 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 113}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 201}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"신연경\", \"num\": 3, \"t\": \"HKL\", \"a\": \"3신연경 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 113}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 202}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 211}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 퀵오픈 아웃\", \"c\": \"attack\", \"ok\": false, \"pid\": 202}]"
     },
     {
       "id": 71,
       "set_no": 2,
       "rally_no": 27,
-      "scorer": "HKL",
-      "server": "박혜진",
+      "scorer": "HDEC",
+      "server": "김다은",
       "server_team": "HKL",
       "cause": "kill",
-      "score_hdec": 16,
-      "score_hkl": 12,
-      "score_home": 16,
-      "score_away": 12,
+      "score_hdec": 17,
+      "score_hkl": 10,
+      "score_home": 17,
+      "score_away": 10,
       "score": {
-        "HDEC": 16,
-        "HKL": 12
+        "HDEC": 17,
+        "HKL": 10
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 4,
       "events": [
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "1김다은 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
+          "pid": 116
         },
         {
+          "n": "이예림",
+          "num": 1,
           "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "1이예림 리시브 정확",
           "c": "receive",
           "ok": true,
-          "pid": 211
+          "pid": 206
         },
         {
+          "n": "김다인",
+          "num": 3,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "조던",
+          "num": 21,
+          "t": "HDEC",
+          "a": "조던 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 116}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 72,
       "set_no": 2,
       "rally_no": 28,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "김희진",
       "server_team": "HDEC",
-      "cause": "kill",
+      "cause": "net",
       "score_hdec": 17,
-      "score_hkl": 12,
+      "score_hkl": 11,
       "score_home": 17,
-      "score_away": 12,
+      "score_away": 11,
       "score": {
         "HDEC": 17,
-        "HKL": 12
+        "HKL": 11
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 6,
       "events": [
         {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "15김희진 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 205
         },
         {
+          "n": "자스티스",
+          "num": 2,
           "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "2자스티스 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 102
         },
         {
+          "n": "이고은",
+          "num": 6,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "6이고은 세트",
           "c": "set",
-          "ok": true,
-          "pid": 114
+          "ok": false,
+          "pid": 105
         },
         {
-          "t": "HDEC",
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
+          "t": "HDEC",
+          "a": "21조던 블록킹 터치넷",
+          "c": "block",
+          "ok": false,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 101}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 205}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 102}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"21조던 블록킹 터치넷\", \"c\": \"block\", \"ok\": false, \"pid\": 202}]"
     },
     {
       "id": 73,
       "set_no": 2,
       "rally_no": 29,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
+      "server": "김수지",
+      "server_team": "HKL",
       "cause": "kill",
       "score_hdec": 18,
-      "score_hkl": 12,
+      "score_hkl": 11,
       "score_home": 18,
-      "score_away": 12,
+      "score_away": 11,
       "score": {
         "HDEC": 18,
-        "HKL": 12
+        "HKL": 11
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 4,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 서브",
           "c": "serve",
           "ok": false,
-          "pid": 207
+          "pid": 106
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 110
+          "ok": false,
+          "pid": 206
         },
         {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "n": "이영주",
+          "num": 5,
+          "t": "HDEC",
+          "a": "5이영주 세트 정확",
           "c": "set",
           "ok": true,
-          "pid": 114
+          "pid": 211
         },
         {
-          "t": "HDEC",
           "n": "조던",
           "num": 21,
-          "a": "공격 득점",
+          "t": "HDEC",
+          "a": "조던 오픈 성공",
           "c": "attack",
           "ok": true,
           "pid": 202
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 106}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 206}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 211}, {\"n\": \"조던\", \"num\": 21, \"t\": \"HDEC\", \"a\": \"조던 오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 202}]"
     },
     {
       "id": 74,
       "set_no": 2,
       "rally_no": 30,
-      "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 17,
-      "score_hkl": 14,
-      "score_home": 17,
-      "score_away": 14,
+      "scorer": "HDEC",
+      "server": "김다인",
+      "server_team": "HDEC",
+      "cause": "out",
+      "score_hdec": 19,
+      "score_hkl": 11,
+      "score_home": 19,
+      "score_away": 11,
       "score": {
-        "HDEC": 17,
-        "HKL": 14
+        "HDEC": 19,
+        "HKL": 11
       },
       "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 5,
       "events": [
         {
+          "n": "정호영",
+          "num": 17,
           "t": "HKL",
-          "n": "서버",
+          "a": "17정호영 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "김다인",
           "num": 3,
-          "a": "서브",
+          "t": "HDEC",
+          "a": "3김다인 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
-        },
-        {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
           "pid": 207
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "a": "1김다은 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 오픈 아웃",
           "c": "attack",
-          "ok": true,
-          "pid": 101
+          "ok": false,
+          "pid": 102
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 104}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 207}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 116}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 오픈 아웃\", \"c\": \"attack\", \"ok\": false, \"pid\": 102}]"
     },
     {
       "id": 75,
       "set_no": 2,
       "rally_no": 31,
-      "scorer": "HDEC",
+      "scorer": "HKL",
       "server": "김다인",
       "server_team": "HDEC",
       "cause": "kill",
+      "score_hdec": 19,
+      "score_hkl": 12,
+      "score_home": 19,
+      "score_away": 12,
+      "score": {
+        "HDEC": 19,
+        "HKL": 12
+      },
+      "landing": [
+        15,
+        75
+      ],
+      "point_idx": 4,
+      "events": [
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 116
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 105
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "킨델란 퀵오픈 성공",
+          "c": "attack",
+          "ok": true,
+          "pid": 101
+        }
+      ],
+      "events_json": "[{\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 207}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 116}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"킨델란 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 101}]"
+    },
+    {
+      "id": 76,
+      "set_no": 2,
+      "rally_no": 32,
+      "scorer": "HKL",
+      "server": "킨델란",
+      "server_team": "HKL",
+      "cause": "blockkill",
       "score_hdec": 19,
       "score_hkl": 13,
       "score_home": 19,
@@ -5444,56 +6845,67 @@ window.BOOTSTRAP_1122 = {
         "HKL": 13
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 스파이크서브",
           "c": "serve",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "이예림",
+          "num": 1,
+          "t": "HDEC",
+          "a": "1이예림 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 206
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "88메가 퀵오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "정호영 블록킹 성공",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 104
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 스파이크서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 101}, {\"n\": \"이예림\", \"num\": 1, \"t\": \"HDEC\", \"a\": \"1이예림 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 206}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"정호영 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 104}]"
     },
     {
-      "id": 76,
+      "id": 77,
       "set_no": 2,
-      "rally_no": 32,
+      "rally_no": 33,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
+      "server": "킨델란",
+      "server_team": "HKL",
+      "cause": "serve_error",
       "score_hdec": 20,
       "score_hkl": 13,
       "score_home": 20,
@@ -5503,114 +6915,100 @@ window.BOOTSTRAP_1122 = {
         "HKL": 13
       },
       "landing": [
-        86,
-        75
-      ],
-      "events": [
-        {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
-          "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "set_no": 2,
-      "rally_no": 33,
-      "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 19,
-      "score_hkl": 15,
-      "score_home": 19,
-      "score_away": 15,
-      "score": {
-        "HDEC": 19,
-        "HKL": 15
-      },
-      "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 2,
       "events": [
         {
+          "n": "이고은",
+          "num": 6,
           "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "a": "6이고은 블록킹 어시스트",
+          "c": "block",
           "ok": false,
-          "pid": 114
+          "pid": 105
         },
         {
-          "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 211
-        },
-        {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
           "n": "킨델란",
           "num": 23,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
+          "t": "HKL",
+          "a": "23킨델란 스파이크서브 아웃",
+          "c": "serve",
+          "ok": false,
           "pid": 101
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 스파이크서브 아웃\", \"c\": \"serve\", \"ok\": false, \"pid\": 101}]"
     },
     {
       "id": 78,
       "set_no": 2,
       "rally_no": 34,
-      "scorer": "HDEC",
-      "server": "김다인",
+      "scorer": "HKL",
+      "server": "이채영",
       "server_team": "HDEC",
+      "cause": "kill",
+      "score_hdec": 20,
+      "score_hkl": 14,
+      "score_home": 20,
+      "score_away": 14,
+      "score": {
+        "HDEC": 20,
+        "HKL": 14
+      },
+      "landing": [
+        15,
+        75
+      ],
+      "point_idx": 4,
+      "events": [
+        {
+          "n": "이채영",
+          "num": 2,
+          "t": "HDEC",
+          "a": "2이채영 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 203
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 110
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트 정확",
+          "c": "set",
+          "ok": true,
+          "pid": 105
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "킨델란 백어택 성공",
+          "c": "attack",
+          "ok": true,
+          "pid": 101
+        }
+      ],
+      "events_json": "[{\"n\": \"이채영\", \"num\": 2, \"t\": \"HDEC\", \"a\": \"2이채영 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 203}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 110}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"킨델란 백어택 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 101}]"
+    },
+    {
+      "id": 79,
+      "set_no": 2,
+      "rally_no": 35,
+      "scorer": "HDEC",
+      "server": "자스티스",
+      "server_team": "HKL",
       "cause": "kill",
       "score_hdec": 21,
       "score_hkl": 14,
@@ -5621,351 +7019,606 @@ window.BOOTSTRAP_1122 = {
         "HKL": 14
       },
       "landing": [
-        86,
-        75
-      ],
-      "events": [
-        {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
-          "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "set_no": 2,
-      "rally_no": 35,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 21,
-      "score_hkl": 15,
-      "score_home": 21,
-      "score_away": 15,
-      "score": {
-        "HDEC": 21,
-        "HKL": 15
-      },
-      "landing": [
-        86,
-        75
-      ],
-      "events": [
-        {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
-          "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "set_no": 2,
-      "rally_no": 36,
-      "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
-      "cause": "kill",
-      "score_hdec": 21,
-      "score_hkl": 16,
-      "score_home": 21,
-      "score_away": 16,
-      "score": {
-        "HDEC": 21,
-        "HKL": 16
-      },
-      "landing": [
-        15,
+        85,
         20
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "13정지윤 블록킹 실패",
+          "c": "block",
           "ok": false,
-          "pid": 114
+          "pid": 215
         },
         {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "이영주",
+          "num": 5,
           "t": "HDEC",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
+          "a": "5이영주 리시브 정확",
           "c": "receive",
           "ok": true,
           "pid": 211
         },
         {
+          "n": "김다인",
+          "num": 3,
           "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "메가 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 215}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 102}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 211}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"메가 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 201}]"
+    },
+    {
+      "id": 80,
+      "set_no": 2,
+      "rally_no": 36,
+      "scorer": "HDEC",
+      "server": "배유나",
+      "server_team": "HDEC",
+      "cause": "blockkill",
+      "score_hdec": 22,
+      "score_hkl": 14,
+      "score_home": 22,
+      "score_away": 14,
+      "score": {
+        "HDEC": 22,
+        "HKL": 14
+      },
+      "landing": [
+        85,
+        20
+      ],
+      "point_idx": 6,
+      "events": [
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 디그 실패",
+          "c": "dig",
+          "ok": false,
+          "pid": 102
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 백어택",
+          "c": "attack",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "정지윤 블록킹 성공",
+          "c": "block",
+          "ok": true,
+          "pid": 215
+        }
+      ],
+      "events_json": "[{\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 102}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 208}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 116}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 백어택\", \"c\": \"attack\", \"ok\": false, \"pid\": 101}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"정지윤 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 215}]"
     },
     {
       "id": 81,
       "set_no": 2,
       "rally_no": 37,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "배유나",
       "server_team": "HDEC",
       "cause": "kill",
       "score_hdec": 23,
-      "score_hkl": 15,
+      "score_hkl": 14,
       "score_home": 23,
-      "score_away": 15,
+      "score_away": 14,
       "score": {
         "HDEC": 23,
-        "HKL": 15
+        "HKL": 14
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 23,
       "events": [
         {
+          "n": "김희진",
+          "num": 4,
           "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "a": "15김희진 블록킹 어시스트",
+          "c": "block",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "고민지",
+          "num": 16,
+          "t": "HKL",
+          "a": "16고민지 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 110
+        },
+        {
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "13정지윤 블록킹",
+          "c": "block",
+          "ok": false,
+          "pid": 215
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 102
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 208
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "13정지윤 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 215
         },
         {
+          "n": "이고은",
+          "num": 6,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "6이고은 유효 블로킹",
+          "c": "block",
+          "ok": true,
+          "pid": 105
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 102
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 208
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 207
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "88메가 퀵오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 201
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 블록킹",
+          "c": "block",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "13정지윤 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 215
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트 정확",
           "c": "set",
           "ok": true,
-          "pid": 114
+          "pid": 207
         },
         {
+          "n": "정지윤",
+          "num": 17,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "정지윤 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 202
+          "pid": 215
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 205}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 208}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 110}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 104}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 블록킹\", \"c\": \"block\", \"ok\": false, \"pid\": 215}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 102}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 101}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 208}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 215}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 105}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 102}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 101}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 208}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 블록킹\", \"c\": \"block\", \"ok\": false, \"pid\": 116}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 215}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 207}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"정지윤 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 215}]"
     },
     {
       "id": 82,
       "set_no": 2,
       "rally_no": 38,
       "scorer": "HDEC",
-      "server": "김다인",
+      "server": "배유나",
       "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 23,
-      "score_hkl": 16,
-      "score_home": 23,
-      "score_away": 16,
+      "cause": "blockkill",
+      "score_hdec": 24,
+      "score_hkl": 14,
+      "score_home": 24,
+      "score_away": 14,
       "score": {
-        "HDEC": 23,
-        "HKL": 16
+        "HDEC": 24,
+        "HKL": 14
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 6,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 디그 실패",
+          "c": "dig",
           "ok": false,
-          "pid": 207
+          "pid": 116
         },
         {
-          "t": "HKL",
-          "n": "리베로",
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 208
+        },
+        {
+          "n": "고민지",
           "num": 16,
-          "a": "리시브",
+          "t": "HKL",
+          "a": "16고민지 리시브 정확",
           "c": "receive",
           "ok": true,
           "pid": 110
         },
         {
+          "n": "이고은",
+          "num": 6,
           "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "a": "6이고은 세트",
           "c": "set",
-          "ok": true,
-          "pid": 114
+          "ok": false,
+          "pid": 105
         },
         {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 속공",
           "c": "attack",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "메가",
+          "num": 88,
+          "t": "HDEC",
+          "a": "메가 블록킹 성공",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 디그 실패\", \"c\": \"dig\", \"ok\": false, \"pid\": 116}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 208}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 110}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 105}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 속공\", \"c\": \"attack\", \"ok\": false, \"pid\": 104}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"메가 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 201}]"
     },
     {
       "id": 83,
       "set_no": 2,
       "rally_no": 39,
       "scorer": "HKL",
-      "server": "박혜진",
-      "server_team": "HKL",
+      "server": "배유나",
+      "server_team": "HDEC",
       "cause": "kill",
-      "score_hdec": 23,
-      "score_hkl": 17,
-      "score_home": 23,
-      "score_away": 17,
+      "score_hdec": 24,
+      "score_hkl": 15,
+      "score_home": 24,
+      "score_away": 15,
       "score": {
-        "HDEC": 23,
-        "HKL": 17
+        "HDEC": 24,
+        "HKL": 15
       },
       "landing": [
         15,
-        20
+        75
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HKL",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 블록킹 어시스트",
+          "c": "block",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "배유나",
+          "num": 10,
+          "t": "HDEC",
+          "a": "10배유나 서브",
           "c": "serve",
           "ok": false,
-          "pid": 114
+          "pid": 208
         },
         {
-          "t": "HDEC",
-          "n": "리베로",
+          "n": "고민지",
           "num": 16,
-          "a": "리시브",
+          "t": "HKL",
+          "a": "16고민지 리시브",
           "c": "receive",
-          "ok": true,
-          "pid": 211
+          "ok": false,
+          "pid": 110
         },
         {
-          "t": "HDEC",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 세트 정확",
           "c": "set",
           "ok": true,
-          "pid": 207
+          "pid": 105
         },
         {
+          "n": "김다은",
+          "num": 4,
           "t": "HKL",
-          "n": "킨델란",
-          "num": 23,
-          "a": "공격 득점",
+          "a": "김다은 퀵오픈 성공",
           "c": "attack",
           "ok": true,
-          "pid": 101
+          "pid": 116
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 205}, {\"n\": \"배유나\", \"num\": 10, \"t\": \"HDEC\", \"a\": \"10배유나 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 208}, {\"n\": \"고민지\", \"num\": 16, \"t\": \"HKL\", \"a\": \"16고민지 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 110}, {\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 세트 정확\", \"c\": \"set\", \"ok\": true, \"pid\": 105}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"김다은 퀵오픈 성공\", \"c\": \"attack\", \"ok\": true, \"pid\": 116}]"
     },
     {
       "id": 84,
       "set_no": 2,
       "rally_no": 40,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
+      "scorer": "HKL",
+      "server": "정호영",
+      "server_team": "HKL",
+      "cause": "blockkill",
+      "score_hdec": 24,
+      "score_hkl": 16,
+      "score_home": 24,
+      "score_away": 16,
+      "score": {
+        "HDEC": 24,
+        "HKL": 16
+      },
+      "landing": [
+        15,
+        75
+      ],
+      "point_idx": 6,
+      "events": [
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "15김희진 블록킹 실패",
+          "c": "block",
+          "ok": false,
+          "pid": 205
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 서브",
+          "c": "serve",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "이채영",
+          "num": 2,
+          "t": "HDEC",
+          "a": "2이채영 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 203
+        },
+        {
+          "n": "이영주",
+          "num": 5,
+          "t": "HDEC",
+          "a": "5이영주 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 211
+        },
+        {
+          "n": "정지윤",
+          "num": 17,
+          "t": "HDEC",
+          "a": "13정지윤 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 215
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "김수지 블록킹 성공",
+          "c": "block",
+          "ok": true,
+          "pid": 106
+        }
+      ],
+      "events_json": "[{\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"15김희진 블록킹 실패\", \"c\": \"block\", \"ok\": false, \"pid\": 205}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 104}, {\"n\": \"이채영\", \"num\": 2, \"t\": \"HDEC\", \"a\": \"2이채영 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 203}, {\"n\": \"이영주\", \"num\": 5, \"t\": \"HDEC\", \"a\": \"5이영주 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 211}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 215}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"김수지 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 106}]"
+    },
+    {
+      "id": 85,
+      "set_no": 2,
+      "rally_no": 41,
+      "scorer": "HKL",
+      "server": "정호영",
+      "server_team": "HKL",
+      "cause": "out",
       "score_hdec": 24,
       "score_hkl": 17,
       "score_home": 24,
@@ -5975,115 +7628,67 @@ window.BOOTSTRAP_1122 = {
         "HKL": 17
       },
       "landing": [
-        86,
+        15,
         75
       ],
+      "point_idx": 5,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "이고은",
+          "num": 6,
+          "t": "HKL",
+          "a": "6이고은 블록킹 어시스트",
+          "c": "block",
+          "ok": false,
+          "pid": 105
+        },
+        {
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "이채영",
+          "num": 2,
+          "t": "HDEC",
+          "a": "2이채영 리시브 정확",
+          "c": "receive",
+          "ok": true,
+          "pid": 203
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "메가",
+          "num": 88,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "88메가 퀵오픈 아웃",
           "c": "attack",
-          "ok": true,
-          "pid": 202
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "set_no": 2,
-      "rally_no": 41,
-      "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
-      "score_hdec": 25,
-      "score_hkl": 17,
-      "score_home": 25,
-      "score_away": 17,
-      "score": {
-        "HDEC": 25,
-        "HKL": 17
-      },
-      "landing": [
-        86,
-        75
-      ],
-      "events": [
-        {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
-          "c": "serve",
           "ok": false,
-          "pid": 207
-        },
-        {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
-          "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
-          "c": "attack",
-          "ok": true,
-          "pid": 202
+          "pid": 201
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"이고은\", \"num\": 6, \"t\": \"HKL\", \"a\": \"6이고은 블록킹 어시스트\", \"c\": \"block\", \"ok\": false, \"pid\": 105}, {\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 104}, {\"n\": \"이채영\", \"num\": 2, \"t\": \"HDEC\", \"a\": \"2이채영 리시브 정확\", \"c\": \"receive\", \"ok\": true, \"pid\": 203}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"메가\", \"num\": 88, \"t\": \"HDEC\", \"a\": \"88메가 퀵오픈 아웃\", \"c\": \"attack\", \"ok\": false, \"pid\": 201}]"
     },
     {
       "id": 86,
       "set_no": 2,
       "rally_no": 42,
       "scorer": "HDEC",
-      "server": "김다인",
-      "server_team": "HDEC",
-      "cause": "kill",
+      "server": "정호영",
+      "server_team": "HKL",
+      "cause": "blockkill",
       "score_hdec": 25,
       "score_hkl": 17,
       "score_home": 25,
@@ -6093,47 +7698,94 @@ window.BOOTSTRAP_1122 = {
         "HKL": 17
       },
       "landing": [
-        86,
-        75
+        85,
+        20
       ],
+      "point_idx": 9,
       "events": [
         {
-          "t": "HDEC",
-          "n": "서버",
-          "num": 3,
-          "a": "서브",
+          "n": "정호영",
+          "num": 17,
+          "t": "HKL",
+          "a": "17정호영 서브",
           "c": "serve",
+          "ok": false,
+          "pid": 104
+        },
+        {
+          "n": "이채영",
+          "num": 2,
+          "t": "HDEC",
+          "a": "2이채영 리시브",
+          "c": "receive",
+          "ok": false,
+          "pid": 203
+        },
+        {
+          "n": "김다인",
+          "num": 3,
+          "t": "HDEC",
+          "a": "3김다인 세트",
+          "c": "set",
           "ok": false,
           "pid": 207
         },
         {
-          "t": "HKL",
-          "n": "리베로",
-          "num": 16,
-          "a": "리시브",
-          "c": "receive",
-          "ok": true,
-          "pid": 110
-        },
-        {
-          "t": "HKL",
-          "n": "세터",
-          "num": 13,
-          "a": "세트",
-          "c": "set",
-          "ok": true,
-          "pid": 114
-        },
-        {
+          "n": "정지윤",
+          "num": 17,
           "t": "HDEC",
-          "n": "조던",
-          "num": 21,
-          "a": "공격 득점",
+          "a": "13정지윤 퀵오픈",
           "c": "attack",
+          "ok": false,
+          "pid": 215
+        },
+        {
+          "n": "김수지",
+          "num": 11,
+          "t": "HKL",
+          "a": "11김수지 유효 블로킹",
+          "c": "block",
           "ok": true,
-          "pid": 202
+          "pid": 106
+        },
+        {
+          "n": "자스티스",
+          "num": 2,
+          "t": "HKL",
+          "a": "2자스티스 디그",
+          "c": "dig",
+          "ok": true,
+          "pid": 102
+        },
+        {
+          "n": "킨델란",
+          "num": 23,
+          "t": "HKL",
+          "a": "23킨델란 세트",
+          "c": "set",
+          "ok": false,
+          "pid": 101
+        },
+        {
+          "n": "김다은",
+          "num": 4,
+          "t": "HKL",
+          "a": "1김다은 오픈",
+          "c": "attack",
+          "ok": false,
+          "pid": 116
+        },
+        {
+          "n": "김희진",
+          "num": 4,
+          "t": "HDEC",
+          "a": "김희진 블록킹 성공",
+          "c": "block",
+          "ok": true,
+          "pid": 205
         }
-      ]
+      ],
+      "events_json": "[{\"n\": \"정호영\", \"num\": 17, \"t\": \"HKL\", \"a\": \"17정호영 서브\", \"c\": \"serve\", \"ok\": false, \"pid\": 104}, {\"n\": \"이채영\", \"num\": 2, \"t\": \"HDEC\", \"a\": \"2이채영 리시브\", \"c\": \"receive\", \"ok\": false, \"pid\": 203}, {\"n\": \"김다인\", \"num\": 3, \"t\": \"HDEC\", \"a\": \"3김다인 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 207}, {\"n\": \"정지윤\", \"num\": 17, \"t\": \"HDEC\", \"a\": \"13정지윤 퀵오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 215}, {\"n\": \"김수지\", \"num\": 11, \"t\": \"HKL\", \"a\": \"11김수지 유효 블로킹\", \"c\": \"block\", \"ok\": true, \"pid\": 106}, {\"n\": \"자스티스\", \"num\": 2, \"t\": \"HKL\", \"a\": \"2자스티스 디그\", \"c\": \"dig\", \"ok\": true, \"pid\": 102}, {\"n\": \"킨델란\", \"num\": 23, \"t\": \"HKL\", \"a\": \"23킨델란 세트\", \"c\": \"set\", \"ok\": false, \"pid\": 101}, {\"n\": \"김다은\", \"num\": 4, \"t\": \"HKL\", \"a\": \"1김다은 오픈\", \"c\": \"attack\", \"ok\": false, \"pid\": 116}, {\"n\": \"김희진\", \"num\": 4, \"t\": \"HDEC\", \"a\": \"김희진 블록킹 성공\", \"c\": \"block\", \"ok\": true, \"pid\": 205}]"
     },
     {
       "id": 87,
@@ -11062,12 +12714,525 @@ window.BOOTSTRAP_1122 = {
   "scenarios": [
     {
       "id": 1,
+      "set_no": 2,
+      "code": "SET2_HL1_MEGA_BACKATTACK_3_0",
+      "title": "🔥 [2세트 HL1] 메가 백어택 포문 개시 3:0 초반 제압",
+      "subtitle": "2세트 3:0 | 김연견 디그 → 김다인 세트 → 메가 백어택 작렬로 무실점 3연속 득점",
+      "attack_team": "HDEC",
+      "sort_order": 0,
+      "phases": [
+        {
+          "name": "김연견 디그 & 김다인 백토스",
+          "dur": 1400,
+          "ball": [
+            {
+              "from": [
+                "def",
+                85,
+                22
+              ],
+              "to": [
+                "atk",
+                25,
+                48
+              ],
+              "h": 22,
+              "delay": 0,
+              "end": 0.45
+            },
+            {
+              "from": [
+                "atk",
+                25,
+                48
+              ],
+              "to": [
+                "atk",
+                83,
+                60
+              ],
+              "h": 20,
+              "delay": 0.48,
+              "end": 0.85
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.L",
+              "to": [
+                25,
+                48
+              ],
+              "delay": 0.1,
+              "end": 0.5
+            },
+            {
+              "who": "atk.S",
+              "to": [
+                83,
+                60
+              ],
+              "delay": 0.25,
+              "end": 0.85,
+              "trail": true
+            }
+          ],
+          "focus": "atk.S",
+          "tags": [
+            "#2세트",
+            "#3대0스타트",
+            "#김연견디그"
+          ],
+          "text": "킨델란의 오픈 강타를 김연견이 완벽하게 디그! 세터 김다인이 후위에서 달려드는 메가에게 백토스를 연결합니다."
+        },
+        {
+          "name": "메가 후위 백어택 대폭발 (3:0)",
+          "dur": 1500,
+          "ball": [
+            {
+              "from": [
+                "atk",
+                83,
+                60
+              ],
+              "to": [
+                "atk",
+                60,
+                74
+              ],
+              "h": 20,
+              "delay": 0,
+              "end": 0.42
+            },
+            {
+              "from": [
+                "atk",
+                60,
+                74
+              ],
+              "to": [
+                "def",
+                12,
+                72
+              ],
+              "h": 12,
+              "delay": 0.44,
+              "end": 0.82
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.OP",
+              "to": [
+                60,
+                74
+              ],
+              "delay": 0.18,
+              "end": 0.45,
+              "trail": true
+            }
+          ],
+          "focus": "atk.OP",
+          "tags": [
+            "#메가백어택",
+            "#초반제압"
+          ],
+          "text": "메가의 폭발적인 백어택이 표승주의 블로킹을 뚫고 내리꽂히며 2세트 시작과 함께 3:0 완벽한 기선제압에 성공합니다!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "set_no": 2,
+      "code": "SET2_HL2_BAE_BLOCK_7_3",
+      "title": "🛡️ [2세트 HL2] 배유나 킬블록 작렬 7:3 리드 확대",
+      "subtitle": "2세트 7:3 | 자스티스 퀵오픈을 배유나·김다인 2인 블로킹으로 완벽 차단",
+      "attack_team": "HDEC",
+      "sort_order": 1,
+      "phases": [
+        {
+          "name": "배유나·김다인 2인 벽 블로킹 (7:3)",
+          "dur": 1500,
+          "ball": [
+            {
+              "from": [
+                "def",
+                30,
+                35
+              ],
+              "to": [
+                "atk",
+                85,
+                25
+              ],
+              "h": 20,
+              "delay": 0,
+              "end": 0.48
+            },
+            {
+              "from": [
+                "atk",
+                85,
+                25
+              ],
+              "to": [
+                "def",
+                18,
+                22
+              ],
+              "h": 10,
+              "delay": 0.52,
+              "end": 0.88
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.MBF",
+              "to": [
+                85,
+                25
+              ],
+              "delay": 0.2,
+              "end": 0.48,
+              "trail": true
+            },
+            {
+              "who": "atk.S",
+              "to": [
+                84,
+                34
+              ],
+              "delay": 0.22,
+              "end": 0.48
+            }
+          ],
+          "focus": "atk.MBF",
+          "tags": [
+            "#2세트",
+            "#배유나블로킹",
+            "#7대3"
+          ],
+          "text": "김다인의 날카로운 서브로 흔든 뒤 자스티스의 퀵오픈을 배유나가 김다인과 함께 완벽히 차단! 7:3으로 달아납니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "set_no": 2,
+      "code": "SET2_HL3_KIM_HJ_BLOCK_15_6",
+      "title": "🧱 [2세트 HL3] 김희진 킬블록! 15:6 압도적 격차",
+      "subtitle": "2세트 15:6 | 메가 디그·이예림 퀵오픈 공방 끝 김희진·김다인 블로킹 완성",
+      "attack_team": "HDEC",
+      "sort_order": 2,
+      "phases": [
+        {
+          "name": "이예림 반격 후 김희진·김다인 철벽 차단",
+          "dur": 1600,
+          "ball": [
+            {
+              "from": [
+                "atk",
+                26,
+                48
+              ],
+              "to": [
+                "atk",
+                83,
+                60
+              ],
+              "h": 20,
+              "delay": 0,
+              "end": 0.35
+            },
+            {
+              "from": [
+                "atk",
+                83,
+                60
+              ],
+              "to": [
+                "def",
+                22,
+                42
+              ],
+              "h": 14,
+              "delay": 0.36,
+              "end": 0.62
+            },
+            {
+              "from": [
+                "def",
+                22,
+                42
+              ],
+              "to": [
+                "atk",
+                85,
+                68
+              ],
+              "h": 20,
+              "delay": 0.64,
+              "end": 0.88
+            },
+            {
+              "from": [
+                "atk",
+                85,
+                68
+              ],
+              "to": [
+                "def",
+                15,
+                70
+              ],
+              "h": 10,
+              "delay": 0.9,
+              "end": 1.15
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.MBB",
+              "to": [
+                85,
+                68
+              ],
+              "delay": 0.55,
+              "end": 0.88,
+              "trail": true
+            },
+            {
+              "who": "atk.S",
+              "to": [
+                84,
+                58
+              ],
+              "delay": 0.58,
+              "end": 0.88
+            }
+          ],
+          "focus": "atk.MBB",
+          "tags": [
+            "#2세트",
+            "#김희진블로킹",
+            "#15대6"
+          ],
+          "text": "끈질긴 수비 공방 끝에 김다은의 오픈 공격을 김희진이 김다인의 어시스트와 함께 찍어 내리며 15:6, 승기를 완전히 굳힙니다!"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "set_no": 2,
+      "code": "SET2_HL4_JUNG_23_TOUCH_RALLY",
+      "title": "⚡ [2세트 HL4] 23구 대접전 끝 정지윤 퀵오픈 23:14",
+      "subtitle": "2세트 23:14 | 배유나 연속 디그 투혼 → 정지윤 대각 퀵오픈으로 랠리 마침표",
+      "attack_team": "HDEC",
+      "sort_order": 3,
+      "phases": [
+        {
+          "name": "배유나·정지윤 연속 수비 & 김다인 세트",
+          "dur": 1500,
+          "ball": [
+            {
+              "from": [
+                "def",
+                84,
+                25
+              ],
+              "to": [
+                "atk",
+                28,
+                45
+              ],
+              "h": 22,
+              "delay": 0,
+              "end": 0.45
+            },
+            {
+              "from": [
+                "atk",
+                28,
+                45
+              ],
+              "to": [
+                "atk",
+                83,
+                60
+              ],
+              "h": 20,
+              "delay": 0.48,
+              "end": 0.85
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.MBF",
+              "to": [
+                28,
+                45
+              ],
+              "delay": 0.1,
+              "end": 0.45,
+              "trail": true
+            },
+            {
+              "who": "atk.S",
+              "to": [
+                83,
+                60
+              ],
+              "delay": 0.25,
+              "end": 0.85
+            }
+          ],
+          "focus": "atk.MBF",
+          "tags": [
+            "#23구랠리",
+            "#배유나디그",
+            "#정지윤"
+          ],
+          "text": "2세트 최장 23터치 대접전! 배유나가 연달아 몸을 날려 디그를 걷어 올리고 김다인이 정지윤에게 연결합니다."
+        },
+        {
+          "name": "정지윤 퀵오픈 마무리 (23:14)",
+          "dur": 1400,
+          "ball": [
+            {
+              "from": [
+                "atk",
+                83,
+                60
+              ],
+              "to": [
+                "atk",
+                86,
+                18
+              ],
+              "h": 18,
+              "delay": 0,
+              "end": 0.4
+            },
+            {
+              "from": [
+                "atk",
+                86,
+                18
+              ],
+              "to": [
+                "def",
+                12,
+                78
+              ],
+              "h": 12,
+              "delay": 0.42,
+              "end": 0.8
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.OHF",
+              "to": [
+                86,
+                18
+              ],
+              "delay": 0.18,
+              "end": 0.42,
+              "trail": true
+            }
+          ],
+          "focus": "atk.OHF",
+          "tags": [
+            "#정지윤퀵오픈",
+            "#23대14"
+          ],
+          "text": "정지윤이 직접 디그한 뒤 쇄도해 꽂아 넣은 퀵오픈! 김다은의 디그를 뚫고 23:14 세트포인트 눈앞에 다가섭니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "set_no": 2,
+      "code": "SET2_HL5_KIM_HJ_SETPOINT_25_17",
+      "title": "🏆 [2세트 HL5] 김희진 끝내기 킬블록! 25:17 세트 승리",
+      "subtitle": "2세트 25:17 | 이채영 리시브·정지윤 공격 연결 뒤 김희진·메가 블로킹으로 2세트 종료",
+      "attack_team": "HDEC",
+      "sort_order": 4,
+      "phases": [
+        {
+          "name": "김희진·메가 끝내기 2인 블로킹 (25:17)",
+          "dur": 1600,
+          "ball": [
+            {
+              "from": [
+                "def",
+                26,
+                32
+              ],
+              "to": [
+                "atk",
+                85,
+                72
+              ],
+              "h": 22,
+              "delay": 0,
+              "end": 0.5
+            },
+            {
+              "from": [
+                "atk",
+                85,
+                72
+              ],
+              "to": [
+                "def",
+                14,
+                70
+              ],
+              "h": 10,
+              "delay": 0.54,
+              "end": 0.9
+            }
+          ],
+          "moves": [
+            {
+              "who": "atk.MBB",
+              "to": [
+                85,
+                72
+              ],
+              "delay": 0.2,
+              "end": 0.5,
+              "trail": true
+            },
+            {
+              "who": "atk.OP",
+              "to": [
+                84,
+                80
+              ],
+              "delay": 0.22,
+              "end": 0.5
+            }
+          ],
+          "focus": "atk.MBB",
+          "tags": [
+            "#2세트승리",
+            "#25대17",
+            "#김희진블로킹3개"
+          ],
+          "text": "세트포인트 24:17에서 김다은의 오픈 공격을 김희진이 메가와 함께 완벽히 차단하며 25:17, 2세트도 현대건설이 가져옵니다!"
+        }
+      ]
+    },
+    {
+      "id": 6,
       "set_no": 3,
       "code": "SET3_HL1_BAE_MOVE_ATTACK",
       "title": "⚡ [3세트 HL1] 배유나 전광석화 이동공격 득점 (2:1)",
       "subtitle": "3세트 2:1 | 이영주 완벽 리시브 → 김다인 세트 → 배유나의 특기인 C속공·이동 공격 작렬",
       "attack_team": "HDEC",
-      "sort_order": 0,
+      "sort_order": 5,
       "phases": [
         {
           "name": "이영주 안정적 리시브 & 김다인 세트",
@@ -11176,13 +13341,13 @@ window.BOOTSTRAP_1122 = {
       ]
     },
     {
-      "id": 2,
+      "id": 7,
       "set_no": 3,
       "code": "SET3_HL2_JORDAN_QUICK_14_12",
       "title": "🏐 [3세트 HL2] 조던 강력 퀵오픈 성공 (14:12)",
       "subtitle": "3세트 14:12 | 조던의 과감한 직선 퀵오픈 스파이크로 리드 유지",
       "attack_team": "HDEC",
-      "sort_order": 1,
+      "sort_order": 6,
       "phases": [
         {
           "name": "조던 안정적 리시브 & 김다인 세트",
@@ -11280,13 +13445,13 @@ window.BOOTSTRAP_1122 = {
       ]
     },
     {
-      "id": 3,
+      "id": 8,
       "set_no": 3,
       "code": "SET3_HL3_BAE_BLOCK_REVERSE",
       "title": "🛡️ [3세트 HL3] 배유나 결정적 킬블록 22:21 역전!",
       "subtitle": "3세트 22:21 | 킨델란의 퀵오픈을 완벽하게 차단하며 승부처 리드 탈환",
       "attack_team": "HDEC",
-      "sort_order": 2,
+      "sort_order": 7,
       "phases": [
         {
           "name": "킨델란 퀵오픈 & 배유나 킬블로킹 폭발",
@@ -11356,13 +13521,13 @@ window.BOOTSTRAP_1122 = {
       ]
     },
     {
-      "id": 4,
+      "id": 9,
       "set_no": 3,
       "code": "SET3_HL4_MEGA_DEUCE_25_25",
       "title": "🔥 [3세트 HL4] 메가 폭발적 퀵오픈 & 25:25 듀스 견인!",
       "subtitle": "3세트 25:25 | 24:25 세트포인트 위기에서 메가의 동점 퀵오픈 폭격",
       "attack_team": "HDEC",
-      "sort_order": 3,
+      "sort_order": 8,
       "phases": [
         {
           "name": "조던 리시브 & 김다인 세트 & 메가 퀵오픈",
@@ -11452,13 +13617,13 @@ window.BOOTSTRAP_1122 = {
       ]
     },
     {
-      "id": 5,
+      "id": 10,
       "set_no": 3,
       "code": "SET3_HL5_JORDAN_MATCH_WIN_28_26",
       "title": "🏆 [3세트 HL5] 조던 퀵오픈 대폭발 28:26 매치포인트 3:0 셧아웃 대승!",
       "subtitle": "3세트 28:26 경기종료 | 정윤주 디그 실패 유도하며 3-0 무실세트 완승 확정",
       "attack_team": "HDEC",
-      "sort_order": 4,
+      "sort_order": 9,
       "phases": [
         {
           "name": "이예림 디그 & 김다인 토스",

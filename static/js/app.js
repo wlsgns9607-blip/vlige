@@ -446,7 +446,7 @@
     const T = { atk: sc.attack_team, def: other(sc.attack_team) };
     const R = { atk: roles(T.atk), def: roles(T.def) };
     const byKey = new Map();
-    ph.moves.forEach((m) => {
+    (ph.moves || []).forEach((m) => {
       const [side, role] = m.who.split('.');
       const team = T[side]; const key = `${team}.${R[side][role]}`;
       byKey.set(key, {
@@ -951,7 +951,7 @@
   }
   function fillTemplate(tpl, R, T) {
     const names = new Set();
-    const text = tpl.replace(/\{(atk|def)\.(\w+)\.(\w+)(?:\|([^}]+))?\}/g, (_, side, role, field, part) => {
+    const text = (tpl || '').replace(/\{(atk|def)\.(\w+)\.(\w+)(?:\|([^}]+))?\}/g, (_, side, role, field, part) => {
       const team = T[side];
       let v;
       if (role === 'team') v = teamField(team, field);
@@ -1282,14 +1282,14 @@
   function renderScenarios() {
     const listEl = $('scenarioList');
     if (!listEl) return;
-    const hasSets = D.scenarios.some((s) => s.set_no);
+    const setNos = [...new Set(D.scenarios.map((s) => s.set_no).filter(Boolean))].sort((a, b) => a - b);
     let filterHtml = '';
-    const currentFilter = S.scenFilter || (D.setNo === 1 ? '1' : (D.setNo === 3 ? '3' : 'all'));
-    if (hasSets) {
+    const rawFilter = S.scenFilter || (D.setNo > 0 && setNos.includes(D.setNo) ? String(D.setNo) : 'all');
+    const currentFilter = (rawFilter === 'all' || setNos.includes(+rawFilter)) ? rawFilter : 'all';
+    if (setNos.length) {
       filterHtml = `<div class="scen-filters" style="display:flex;gap:6px;padding:4px 6px 8px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:6px;">
         <button type="button" class="rf ${currentFilter === 'all' ? 'active' : ''}" data-sf="all" style="padding:2px 8px;font-size:11px;">전체 (${D.scenarios.length})</button>
-        <button type="button" class="rf ${currentFilter === '1' ? 'active' : ''}" data-sf="1" style="padding:2px 8px;font-size:11px;">1세트 5대 득점</button>
-        <button type="button" class="rf ${currentFilter === '3' ? 'active' : ''}" data-sf="3" style="padding:2px 8px;font-size:11px;">3세트 5대 득점</button>
+        ${setNos.map((n) => `<button type="button" class="rf ${currentFilter === String(n) ? 'active' : ''}" data-sf="${n}" style="padding:2px 8px;font-size:11px;">${n}세트 5대 득점</button>`).join('')}
       </div>`;
     }
     const items = D.scenarios.filter((s) => currentFilter === 'all' || String(s.set_no) === currentFilter);
@@ -1442,13 +1442,12 @@
     stopAll(); stopTween();
     useView(n);
     if (n === 0 && S.mode === 'replay') S.mode = 'scenario';
-    if (n === 1 || n === 3) S.scenFilter = String(n);
-    else if (n === 0) S.scenFilter = 'all';
+    S.scenFilter = (n > 0 && D.scenarios.some((s) => s.set_no === n)) ? String(n) : 'all';
     D.teamIds.forEach((t) => { S.rot[t] = [...BASE_ROT]; S.rotCount[t] = 0; });
     S.rp = null; S.live = null; S.lastScore = {};
     buildTokens();
     S.pos = baseFormation();
-    renderSetBar(); renderHeadline(); renderMatchStats(); renderList(); renderCard(); renderModeUI();
+    renderSetBar(); renderHeadline(); renderMatchStats(); renderList(); renderCard(); renderScenarios(); renderModeUI();
     idle();
   }
 
@@ -1476,7 +1475,10 @@
 
   function switchMatch(dateVal) {
     if (!window.MATCHES) return false;
-    const key = (dateVal.includes('11-22') && (window.MATCHES['2024-11-22'] || window.MATCHES['2026-11-22'])) ? (window.MATCHES['2024-11-22'] ? '2024-11-22' : '2026-11-22') :
+    const key = (dateVal.includes('12-05') && (window.MATCHES['2024-12-05'] || window.MATCHES['2026-12-05'])) ? (window.MATCHES['2024-12-05'] ? '2024-12-05' : '2026-12-05') :
+      (dateVal.includes('12-01') && (window.MATCHES['2024-12-01'] || window.MATCHES['2026-12-01'])) ? (window.MATCHES['2024-12-01'] ? '2024-12-01' : '2026-12-01') :
+      (dateVal.includes('11-29') && (window.MATCHES['2024-11-29'] || window.MATCHES['2026-11-29'])) ? (window.MATCHES['2024-11-29'] ? '2024-11-29' : '2026-11-29') :
+      (dateVal.includes('11-22') && (window.MATCHES['2024-11-22'] || window.MATCHES['2026-11-22'])) ? (window.MATCHES['2024-11-22'] ? '2024-11-22' : '2026-11-22') :
       (dateVal.includes('11-16') && (window.MATCHES['2024-11-16'] || window.MATCHES['2026-11-16'])) ? (window.MATCHES['2024-11-16'] ? '2024-11-16' : '2026-11-16') :
       (dateVal.includes('11-08') && (window.MATCHES['2024-11-08'] || window.MATCHES['2026-11-08'])) ? (window.MATCHES['2024-11-08'] ? '2024-11-08' : '2026-11-08') :
         (dateVal.includes('11-03') && (window.MATCHES['2024-11-03'] || window.MATCHES['2026-11-03'])) ? (window.MATCHES['2024-11-03'] ? '2024-11-03' : '2026-11-03') :
@@ -1485,7 +1487,7 @@
               (window.MATCHES[dateVal] ? dateVal :
                 window.MATCHES[dateVal.replace('2024-', '2026-')] ? dateVal.replace('2024-', '2026-') :
                   window.MATCHES[dateVal.replace('2026-', '2024-')] ? dateVal.replace('2026-', '2024-') : null);
-    const raw = (key && window.MATCHES[key]) ? window.MATCHES[key] : (dateVal.includes('11-22') ? window.BOOTSTRAP_1122 : (dateVal.includes('11-16') ? window.BOOTSTRAP_1116 : (dateVal.includes('11-08') ? window.BOOTSTRAP_1108 : null)));
+    const raw = (key && window.MATCHES[key]) ? window.MATCHES[key] : (dateVal.includes('12-05') ? window.BOOTSTRAP_1205 : (dateVal.includes('12-01') ? window.BOOTSTRAP_1201 : (dateVal.includes('11-29') ? window.BOOTSTRAP_1129 : (dateVal.includes('11-22') ? window.BOOTSTRAP_1122 : (dateVal.includes('11-16') ? window.BOOTSTRAP_1116 : (dateVal.includes('11-08') ? window.BOOTSTRAP_1108 : null))))));
     if (!raw) return false;
     stopAll(); stopTween();
     S.matchDate = key;
@@ -1495,6 +1497,7 @@
     S.panelTeam = S.home;
     D.teamIds.forEach((t) => { S.rot[t] = [...BASE_ROT]; S.rotCount[t] = 0; });
     S.scenario = 0;
+    S.scenFilter = 'all';
     S.phase = -1;
     S.selected = null;
     S.focusKey = null;
@@ -1643,6 +1646,22 @@
     function normalizeDate(raw) {
       if (!raw) return '2024-11-22';
       const s = String(raw).trim().toLowerCase();
+      if (s.includes('12-05') || s.includes('1205') || s.includes('12/05') || s.includes('12/5') ||
+        s.includes('12.05') || s.includes('12.5') || s === '05' || s === '5' ||
+        s.endsWith('-05') || s.endsWith('.05') || s.endsWith('/05') ||
+        s.includes('정관장') && s.includes('현대')) {
+        return '2024-12-05';
+      }
+      if (s.includes('11-29') || s.includes('1129') || s.includes('11/29') || s.includes('11.29') ||
+        s === '29' || s.endsWith('-29') || s.endsWith('.29') || s.endsWith('/29') ||
+        s.includes('soop') || s.includes('숲') || s.includes('이즈쉬에') || s.includes('박은서')) {
+        return '2024-11-29';
+      }
+      if (s.includes('12-01') || s.includes('1201') || s.includes('12/01') || s.includes('12/1') ||
+        s.includes('12.01') || s.includes('12.1') || s === '01' || s === '1' ||
+        s.endsWith('-01') || s.endsWith('.01') || s.endsWith('/01')) {
+        return '2024-12-01';
+      }
       if (s.includes('11-22') || s.includes('1122') || s.includes('11/22') || s.includes('11.22') ||
         s === '22' || s.endsWith('-22') || s.endsWith('.22') || s.endsWith('/22') ||
         (s.includes('현대') && s.includes('흥국')) || (s.includes('흥국') && s.includes('현대')) ||
@@ -1699,7 +1718,46 @@
       const d = new Date(dateVal + 'T00:00:00');
       const dayName = isNaN(d.getTime()) ? '월' : DAYS[d.getDay()];
 
-      if (dateVal.includes('11-22')) {
+      if (dateVal.includes('12-05')) {
+        switchMatch(dateVal);
+        if (display) {
+          display.innerHTML = `
+            <span class="match-badge active-match" style="background:rgba(226,37,43,0.25);border-color:#E2252B;">
+              <i class="dot-live" style="background:#E2252B;"></i> <b id="matchDateText">2024년 12월 05일 (${dayName})</b> 16:00
+            </span>
+            <span class="match-venue" id="matchVenueText">대전충무체육관 · 정규리그 (현대건설 3:0 완승)</span>
+          `;
+        }
+        setCaster('📅 경기 날짜 선택', ['#2024-12-05', '#정관장', '#현대건설'],
+          '12월 05일 [정관장 vs 현대건설] 경기 기록이 선택되었습니다. 정관장(홈) 0 : 3 현대건설(어웨이), 정지윤 16득점·이한비 13득점·부키리치 11득점 등 양팀 선수별 기록과 전력 비교를 확인할 수 있습니다.',
+          new Set(), false);
+      } else if (dateVal.includes('11-29')) {
+        switchMatch(dateVal);
+        if (display) {
+          display.innerHTML = `
+            <span class="match-badge active-match" style="background:rgba(0,102,255,0.25);border-color:#0066FF;">
+              <i class="dot-live" style="background:#0066FF;"></i> <b id="matchDateText">2024년 11월 29일 (${dayName})</b> 16:00
+            </span>
+            <span class="match-venue" id="matchVenueText">숲 스타디움 · 정규리그 (SOOP 3:0 완승)</span>
+          `;
+        }
+        setCaster('📅 경기 날짜 선택', ['#2024-11-29', '#SOOP', '#한국도로공사'],
+          '11월 29일 [SOOP vs 한국도로공사] 경기 기록이 선택되었습니다. SOOP(홈) 3 : 0 한국도로공사(어웨이), 이즈쉬에 14득점·박은서 12득점·모마 19득점 등 양팀 선수별 기록과 전력 비교를 확인할 수 있습니다.',
+          new Set(), false);
+      } else if (dateVal.includes('12-01')) {
+        switchMatch(dateVal);
+        if (display) {
+          display.innerHTML = `
+            <span class="match-badge active-match" style="background:rgba(236,0,140,0.25);border-color:#EC008C;">
+              <i class="dot-live" style="background:#EC008C;"></i> <b id="matchDateText">2024년 12월 01일 (${dayName})</b> 16:00
+            </span>
+            <span class="match-venue" id="matchVenueText">인천삼산월드체육관 · 정규리그 (흥국생명 98:91 승리)</span>
+          `;
+        }
+        setCaster('📅 경기 날짜 선택', ['#2024-12-01', '#흥국생명', '#현대건설'],
+          '12월 01일 [흥국생명 vs 현대건설] 경기 기록이 선택되었습니다. 흥국생명(홈) 98 : 91 현대건설(어웨이), 자스티스 23득점·조던 25득점 등 양팀 선수별 기록과 전력 비교를 확인할 수 있습니다.',
+          new Set(), false);
+      } else if (dateVal.includes('11-22')) {
         switchMatch(dateVal);
         if (display) {
           display.innerHTML = `

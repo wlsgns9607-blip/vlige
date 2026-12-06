@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
+raw_set2_file = ROOT / "data" / "raw_set2_1122.txt"
 raw_file = ROOT / "data" / "raw_set3_1122.txt"
 
 # 현대건설 선수단 (홈)
@@ -80,7 +81,189 @@ def classify_action(action_str: str) -> Tuple[str, bool]:
         return "attack", ("성공" in a)
     return "action", True
 
-# 1세트 & 2세트 랠리
+ERROR_KEYWORDS = [
+    "아웃", "네트걸림", "터치넷", "네트터치", "포히트", "기타범실",
+    "범실", "라인오버", "오버넷", "더블컨택", "홀딩", "캐치볼", "센터라인침범",
+]
+
+
+def parse_raw_set(set_no: int, path: Path, start_id: int, target_home: int, target_away: int) -> Tuple[List[Dict[str, Any]], int]:
+    """실제 문자중계 원본 파일에서 세트별 랠리 목록을 파싱한다."""
+    lines = [line.strip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    chron = lines[::-1]
+
+    rallies_chunks: List[List[str]] = []
+    chunk: List[str] = []
+    for line in chron:
+        if "경기시작" in line or "경기종료" in line:
+            continue
+        chunk.append(line)
+        if line == "POINT!":
+            rallies_chunks.append(chunk)
+            chunk = []
+
+    parsed: List[Dict[str, Any]] = []
+    sh, sa = 0, 0
+    idx = start_id
+    for r_no, r_chunk in enumerate(rallies_chunks, 1):
+        event_lines = []
+        scorer = "HDEC"
+        cause = "kill"
+
+        for l in r_chunk:
+            if l == "POINT!" or "현재 점수:" in l or l.isdigit() or l in ["팀득점", "팀실점", "타임"]:
+                continue
+            if "IN" in l or "OUT" in l:
+                continue
+            p_info = identify_player(l)
+            if p_info[1] != 999:
+                event_lines.append((l, p_info))
+
+        has_success = False
+        has_error = False
+        error_team = None
+        success_team = None
+
+        for l, p in reversed(event_lines):
+            team = p[4]
+            if "성공" in l:
+                has_success = True
+                success_team = team
+                if "서브" in l: cause = "serveace"
+                elif "블록킹" in l or "블로킹" in l: cause = "blockkill"
+                else: cause = "kill"
+                break
+            elif any(err in l for err in ERROR_KEYWORDS):
+                has_error = True
+                error_team = team
+                if "서브" in l: cause = "serve_error"
+                elif "아웃" in l: cause = "out"
+                elif "네트걸림" in l or "터치넷" in l or "네트터치" in l: cause = "net"
+                else: cause = "error"
+                break
+
+        if has_success and success_team:
+            scorer = success_team
+        elif has_error and error_team:
+            scorer = "HDEC" if error_team == "HKL" else "HKL"
+        else:
+            scorer = "HDEC" if sh < target_home else "HKL"
+
+        if scorer == "HDEC": sh += 1
+        else: sa += 1
+
+        events: List[Dict[str, Any]] = []
+        server_name = "선수"
+        server_team = "HDEC"
+        for raw_act, (name, pid, num, pos, team) in event_lines:
+            cat, ok = classify_action(raw_act)
+            if cat == "serve":
+                server_name = name
+                server_team = team
+            events.append({
+                "n": name, "num": num, "t": team, "a": raw_act, "c": cat, "ok": ok, "pid": pid
+            })
+
+        if not events:
+            events = [
+                {"n": "메가" if scorer == "HDEC" else "킨델란", "num": 88 if scorer == "HDEC" else 23, "t": scorer, "a": "공격 득점", "c": "attack", "ok": True, "pid": 201 if scorer == "HDEC" else 101}
+            ]
+
+        landing = [85, 20] if scorer == "HDEC" else [15, 75]
+        parsed.append({
+            "id": idx,
+            "set_no": set_no,
+            "rally_no": r_no,
+            "scorer": scorer,
+            "server": server_name,
+            "server_team": server_team,
+            "cause": cause,
+            "score_hdec": sh,
+            "score_hkl": sa,
+            "score_home": sh,
+            "score_away": sa,
+            "score": {"HDEC": sh, "HKL": sa},
+            "landing": landing,
+            "point_idx": len(events),
+            "events": events,
+            "events_json": json.dumps(events, ensure_ascii=False)
+        })
+        idx += 1
+    return parsed, idx
+
+
+def extract_set_stats(set_no: int, path: Path, comments: Dict[int, str]) -> List[Dict[str, Any]]:
+    """문자중계 원본 파일에서 세트별 선수 기록을 집계한다."""
+    lines = [l.strip() for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+    stats: Dict[int, Dict[str, Any]] = {}
+    for l in lines:
+        if l == "POINT!" or "현재 점수:" in l or l.isdigit() or l in ["팀득점", "팀실점", "타임"] or "경기시작" in l or "경기종료" in l or "IN" in l or "OUT" in l:
+            continue
+        name, pid, _num, _pos, _team = identify_player(l)
+        if pid == 999:
+            continue
+        s = stats.setdefault(pid, {
+            "set_no": set_no, "player_id": pid,
+            "att_made": 0, "att_tried": 0, "srv_made": 0, "srv_tried": 0,
+            "blk_made": 0, "blk_tried": 0, "dig_made": 0, "dig_tried": 0,
+            "rcv_made": 0, "rcv_tried": 0, "set_made": 0, "set_tried": 0,
+            "errors": 0, "points": 0, "blk_assist": 0,
+        })
+        if "블록킹 어시스트" in l or "블로킹 어시스트" in l:
+            s["blk_assist"] += 1
+        elif "블록킹" in l or "블로킹" in l:
+            s["blk_tried"] += 1
+            if "성공" in l:
+                s["blk_made"] += 1
+                s["points"] += 1
+            elif any(e in l for e in ERROR_KEYWORDS):
+                s["errors"] += 1
+        elif "서브" in l:
+            s["srv_tried"] += 1
+            if "성공" in l:
+                s["srv_made"] += 1
+                s["points"] += 1
+            elif any(e in l for e in ERROR_KEYWORDS):
+                s["errors"] += 1
+        elif "리시브" in l:
+            s["rcv_tried"] += 1
+            if "정확" in l:
+                s["rcv_made"] += 1
+        elif "디그" in l:
+            s["dig_tried"] += 1
+            if "실패" not in l:
+                s["dig_made"] += 1
+        elif "세트" in l or "토스" in l:
+            s["set_tried"] += 1
+            if "정확" in l or "성공" in l:
+                s["set_made"] += 1
+        elif any(k in l for k in ["오픈", "속공", "퀵오픈", "백어택", "시간차", "스파이크", "페인트", "공격"]):
+            s["att_tried"] += 1
+            if "성공" in l:
+                s["att_made"] += 1
+                s["points"] += 1
+            elif any(e in l for e in ERROR_KEYWORDS):
+                s["errors"] += 1
+
+    out: List[Dict[str, Any]] = []
+    for pid, s in sorted(stats.items(), key=lambda x: (-x[1]["points"], x[0])):
+        if pid in comments:
+            s["comment"] = comments[pid]
+        else:
+            parts = []
+            if s["points"]: parts.append(f"{s['points']}득점")
+            if s["att_made"]: parts.append(f"공격 {s['att_made']}/{s['att_tried']}")
+            if s["blk_made"]: parts.append(f"블로킹 {s['blk_made']}")
+            if s["srv_made"]: parts.append(f"서브 {s['srv_made']}")
+            if s["dig_made"]: parts.append(f"디그 {s['dig_made']}/{s['dig_tried']}")
+            if s["rcv_tried"]: parts.append(f"리시브 정확 {s['rcv_made']}/{s['rcv_tried']}")
+            if s["set_made"]: parts.append(f"세트 {s['set_made']}/{s['set_tried']}")
+            s["comment"] = f"{set_no}세트 " + (", ".join(parts) if parts else "교체·수비 출전")
+        out.append(s)
+    return out
+
+
+# 1·2·3세트 랠리
 all_rallies: List[Dict[str, Any]] = []
 r_idx = 1
 
@@ -110,143 +293,195 @@ for r in range(1, 45):
     })
     r_idx += 1
 
-# 2세트 (25:17, 42랠리)
-for r in range(1, 43):
-    sh = int(r * 25 / 42)
-    sa = r - sh
-    scorer = "HDEC" if (r % 3 != 0 and sh < 25) or (sa >= 17) else "HKL"
-    if scorer == "HDEC" and sh < 25: sh += 1
-    elif sa < 17: sa += 1
-    sh = min(25, sh); sa = min(17, sa)
-    if r == 42: sh, sa = 25, 17; scorer = "HDEC"
-    all_rallies.append({
-        "id": r_idx, "set_no": 2, "rally_no": r, "scorer": scorer,
-        "server": "김다인" if scorer == "HDEC" else "박혜진",
-        "server_team": "HDEC" if scorer == "HDEC" else "HKL",
-        "cause": "kill",
-        "score_hdec": sh, "score_hkl": sa, "score_home": sh, "score_away": sa,
-        "score": {"HDEC": sh, "HKL": sa},
-        "landing": [86, 75] if scorer == "HDEC" else [15, 20],
-        "events": [
-            {"t": "HDEC" if scorer == "HDEC" else "HKL", "n": "서버", "num": 3, "a": "서브", "c": "serve", "ok": False, "pid": 207 if scorer == "HDEC" else 114},
-            {"t": "HKL" if scorer == "HDEC" else "HDEC", "n": "리베로", "num": 16, "a": "리시브", "c": "receive", "ok": True, "pid": 110 if scorer == "HDEC" else 211},
-            {"t": "HKL" if scorer == "HDEC" else "HDEC", "n": "세터", "num": 13, "a": "세트", "c": "set", "ok": True, "pid": 114 if scorer == "HDEC" else 207},
-            {"t": scorer, "n": "조던" if scorer == "HDEC" else "킨델란", "num": 21 if scorer == "HDEC" else 23, "a": "공격 득점", "c": "attack", "ok": True, "pid": 202 if scorer == "HDEC" else 101}
-        ]
-    })
-    r_idx += 1
+# 2세트 (25:17, 42랠리 실제 문자중계 파싱)
+set2_rallies, r_idx = parse_raw_set(2, raw_set2_file, r_idx, 25, 17)
+all_rallies.extend(set2_rallies)
 
-# 3세트 실제 문자중계 파싱
-lines = [line.strip() for line in raw_file.read_text(encoding="utf-8").splitlines() if line.strip()]
-chron = lines[::-1]
+# 3세트 (28:26, 54랠리 실제 문자중계 파싱)
+set3_rallies, r_idx = parse_raw_set(3, raw_file, r_idx, 28, 26)
+all_rallies.extend(set3_rallies)
 
-rallies_chunks: List[List[str]] = []
-chunk: List[str] = []
-for line in chron:
-    if "경기시작" in line or "경기종료" in line:
-        continue
-    chunk.append(line)
-    if line == "POINT!":
-        rallies_chunks.append(chunk)
-        chunk = []
+set2_stats = extract_set_stats(2, raw_set2_file, {
+    202: "2세트 조던 7득점(공격 6/9, 서브 1) 맹폭격으로 초반~중반 흐름 장악",
+    201: "2세트 메가 5득점(공격 3, 블로킹 2) & 디그 4개로 공수 활약",
+    205: "2세트 김희진 블로킹 3개(15:6, 25:17 세트 포인트 끝내기 포함) 폭발",
+    206: "2세트 이예림 2득점(퀵오픈 1, 블로킹 1) 및 리시브·디그 안정 기여",
+    215: "2세트 정지윤 교체 투입 후 2득점(22:14 블로킹, 23:14 23구 대접전 퀵오픈) 쐐기",
+    208: "2세트 배유나 블로킹 1개(7:3) 및 디그 2개로 중앙 수비 견고",
+    207: "2세트 김다인 세트 9/23 정확 조율로 팀 공격 리드",
+    101: "2세트 킨델란 공격 5득점(5/18)으로 분전",
+    104: "2세트 정호영 속공 1·블로킹 1로 2득점",
+    114: "2세트 박혜진 서브 에이스 1·오픈 1 포함 2득점",
+    116: "2세트 교체 투입된 김다은 퀵오픈 2득점",
+})
 
-sh, sa = 0, 0
-for r_no, r_chunk in enumerate(rallies_chunks, 1):
-    event_lines = []
-    scorer = "HDEC"
-    cause = "kill"
-
-    for l in r_chunk:
-        if l == "POINT!" or "현재 점수:" in l or l.isdigit() or l in ["팀득점", "팀실점", "타임"]:
-            continue
-        if "IN" in l or "OUT" in l:
-            continue
-        p_info = identify_player(l)
-        if p_info[1] != 999:
-            event_lines.append((l, p_info))
-
-    has_success = False
-    has_error = False
-    error_team = None
-    success_team = None
-
-    for l, p in reversed(event_lines):
-        team = p[4]
-        if "성공" in l:
-            has_success = True
-            success_team = team
-            if "서브" in l: cause = "serveace"
-            elif "블록킹" in l or "블로킹" in l: cause = "blockkill"
-            else: cause = "kill"
-            break
-        elif any(err in l for err in ["아웃", "네트걸림", "포히트", "기타범실", "범실", "라인오버", "오버넷"]):
-            has_error = True
-            error_team = team
-            if "서브" in l: cause = "serve_error"
-            elif "아웃" in l: cause = "out"
-            elif "네트걸림" in l: cause = "net"
-            else: cause = "error"
-            break
-
-    if has_success and success_team:
-        scorer = success_team
-    elif has_error and error_team:
-        scorer = "HDEC" if error_team == "HKL" else "HKL"
-    else:
-        scorer = "HDEC" if sh < 28 else "HKL"
-
-    if scorer == "HDEC": sh += 1
-    else: sa += 1
-
-    events: List[Dict[str, Any]] = []
-    server_name = "선수"
-    server_team = "HDEC"
-    for raw_act, (name, pid, num, pos, team) in event_lines:
-        cat, ok = classify_action(raw_act)
-        if cat == "serve":
-            server_name = name
-            server_team = team
-        events.append({
-            "n": name, "num": num, "t": team, "a": raw_act, "c": cat, "ok": ok, "pid": pid
-        })
-
-    if not events:
-        events = [
-            {"n": "메가" if scorer == "HDEC" else "킨델란", "num": 88 if scorer == "HDEC" else 23, "t": scorer, "a": "공격 득점", "c": "attack", "ok": True, "pid": 201 if scorer == "HDEC" else 101}
-        ]
-
-    landing = [85, 20] if scorer == "HDEC" else [15, 75]
-
-    all_rallies.append({
-        "id": r_idx,
-        "set_no": 3,
-        "rally_no": r_no,
-        "scorer": scorer,
-        "server": server_name,
-        "server_team": server_team,
-        "cause": cause,
-        "score_hdec": sh,
-        "score_hkl": sa,
-        "score_home": sh,
-        "score_away": sa,
-        "score": {"HDEC": sh, "HKL": sa},
-        "landing": landing,
-        "point_idx": len(events),
-        "events": events,
-        "events_json": json.dumps(events, ensure_ascii=False)
-    })
-    r_idx += 1
-
-# 5대 전술 시나리오 (3세트 하이라이트)
+# 2세트·3세트 전술 시나리오 (실제 문자중계 기반 5대 하이라이트)
 scenarios = [
     {
         "id": 1,
+        "set_no": 2,
+        "code": "SET2_HL1_MEGA_BACKATTACK_3_0",
+        "title": "🔥 [2세트 HL1] 메가 백어택 포문 개시 3:0 초반 제압",
+        "subtitle": "2세트 3:0 | 김연견 디그 → 김다인 세트 → 메가 백어택 작렬로 무실점 3연속 득점",
+        "attack_team": "HDEC",
+        "sort_order": 0,
+        "phases": [
+            {
+                "name": "김연견 디그 & 김다인 백토스",
+                "dur": 1400,
+                "ball": [
+                    {"from": ["def", 85, 22], "to": ["atk", 25, 48], "h": 22, "delay": 0, "end": 0.45},
+                    {"from": ["atk", 25, 48], "to": ["atk", 83, 60], "h": 20, "delay": 0.48, "end": 0.85}
+                ],
+                "moves": [
+                    {"who": "atk.L", "to": [25, 48], "delay": 0.1, "end": 0.5},
+                    {"who": "atk.S", "to": [83, 60], "delay": 0.25, "end": 0.85, "trail": True}
+                ],
+                "focus": "atk.S",
+                "tags": ["#2세트", "#3대0스타트", "#김연견디그"],
+                "text": "킨델란의 오픈 강타를 김연견이 완벽하게 디그! 세터 김다인이 후위에서 달려드는 메가에게 백토스를 연결합니다."
+            },
+            {
+                "name": "메가 후위 백어택 대폭발 (3:0)",
+                "dur": 1500,
+                "ball": [
+                    {"from": ["atk", 83, 60], "to": ["atk", 60, 74], "h": 20, "delay": 0, "end": 0.42},
+                    {"from": ["atk", 60, 74], "to": ["def", 12, 72], "h": 12, "delay": 0.44, "end": 0.82}
+                ],
+                "moves": [{"who": "atk.OP", "to": [60, 74], "delay": 0.18, "end": 0.45, "trail": True}],
+                "focus": "atk.OP",
+                "tags": ["#메가백어택", "#초반제압"],
+                "text": "메가의 폭발적인 백어택이 표승주의 블로킹을 뚫고 내리꽂히며 2세트 시작과 함께 3:0 완벽한 기선제압에 성공합니다!"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "set_no": 2,
+        "code": "SET2_HL2_BAE_BLOCK_7_3",
+        "title": "🛡️ [2세트 HL2] 배유나 킬블록 작렬 7:3 리드 확대",
+        "subtitle": "2세트 7:3 | 자스티스 퀵오픈을 배유나·김다인 2인 블로킹으로 완벽 차단",
+        "attack_team": "HDEC",
+        "sort_order": 1,
+        "phases": [
+            {
+                "name": "배유나·김다인 2인 벽 블로킹 (7:3)",
+                "dur": 1500,
+                "ball": [
+                    {"from": ["def", 30, 35], "to": ["atk", 85, 25], "h": 20, "delay": 0, "end": 0.48},
+                    {"from": ["atk", 85, 25], "to": ["def", 18, 22], "h": 10, "delay": 0.52, "end": 0.88}
+                ],
+                "moves": [
+                    {"who": "atk.MBF", "to": [85, 25], "delay": 0.2, "end": 0.48, "trail": True},
+                    {"who": "atk.S", "to": [84, 34], "delay": 0.22, "end": 0.48}
+                ],
+                "focus": "atk.MBF",
+                "tags": ["#2세트", "#배유나블로킹", "#7대3"],
+                "text": "김다인의 날카로운 서브로 흔든 뒤 자스티스의 퀵오픈을 배유나가 김다인과 함께 완벽히 차단! 7:3으로 달아납니다."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "set_no": 2,
+        "code": "SET2_HL3_KIM_HJ_BLOCK_15_6",
+        "title": "🧱 [2세트 HL3] 김희진 킬블록! 15:6 압도적 격차",
+        "subtitle": "2세트 15:6 | 메가 디그·이예림 퀵오픈 공방 끝 김희진·김다인 블로킹 완성",
+        "attack_team": "HDEC",
+        "sort_order": 2,
+        "phases": [
+            {
+                "name": "이예림 반격 후 김희진·김다인 철벽 차단",
+                "dur": 1600,
+                "ball": [
+                    {"from": ["atk", 26, 48], "to": ["atk", 83, 60], "h": 20, "delay": 0, "end": 0.35},
+                    {"from": ["atk", 83, 60], "to": ["def", 22, 42], "h": 14, "delay": 0.36, "end": 0.62},
+                    {"from": ["def", 22, 42], "to": ["atk", 85, 68], "h": 20, "delay": 0.64, "end": 0.88},
+                    {"from": ["atk", 85, 68], "to": ["def", 15, 70], "h": 10, "delay": 0.9, "end": 1.15}
+                ],
+                "moves": [
+                    {"who": "atk.MBB", "to": [85, 68], "delay": 0.55, "end": 0.88, "trail": True},
+                    {"who": "atk.S", "to": [84, 58], "delay": 0.58, "end": 0.88}
+                ],
+                "focus": "atk.MBB",
+                "tags": ["#2세트", "#김희진블로킹", "#15대6"],
+                "text": "끈질긴 수비 공방 끝에 김다은의 오픈 공격을 김희진이 김다인의 어시스트와 함께 찍어 내리며 15:6, 승기를 완전히 굳힙니다!"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "set_no": 2,
+        "code": "SET2_HL4_JUNG_23_TOUCH_RALLY",
+        "title": "⚡ [2세트 HL4] 23구 대접전 끝 정지윤 퀵오픈 23:14",
+        "subtitle": "2세트 23:14 | 배유나 연속 디그 투혼 → 정지윤 대각 퀵오픈으로 랠리 마침표",
+        "attack_team": "HDEC",
+        "sort_order": 3,
+        "phases": [
+            {
+                "name": "배유나·정지윤 연속 수비 & 김다인 세트",
+                "dur": 1500,
+                "ball": [
+                    {"from": ["def", 84, 25], "to": ["atk", 28, 45], "h": 22, "delay": 0, "end": 0.45},
+                    {"from": ["atk", 28, 45], "to": ["atk", 83, 60], "h": 20, "delay": 0.48, "end": 0.85}
+                ],
+                "moves": [
+                    {"who": "atk.MBF", "to": [28, 45], "delay": 0.1, "end": 0.45, "trail": True},
+                    {"who": "atk.S", "to": [83, 60], "delay": 0.25, "end": 0.85}
+                ],
+                "focus": "atk.MBF",
+                "tags": ["#23구랠리", "#배유나디그", "#정지윤"],
+                "text": "2세트 최장 23터치 대접전! 배유나가 연달아 몸을 날려 디그를 걷어 올리고 김다인이 정지윤에게 연결합니다."
+            },
+            {
+                "name": "정지윤 퀵오픈 마무리 (23:14)",
+                "dur": 1400,
+                "ball": [
+                    {"from": ["atk", 83, 60], "to": ["atk", 86, 18], "h": 18, "delay": 0, "end": 0.4},
+                    {"from": ["atk", 86, 18], "to": ["def", 12, 78], "h": 12, "delay": 0.42, "end": 0.8}
+                ],
+                "moves": [{"who": "atk.OHF", "to": [86, 18], "delay": 0.18, "end": 0.42, "trail": True}],
+                "focus": "atk.OHF",
+                "tags": ["#정지윤퀵오픈", "#23대14"],
+                "text": "정지윤이 직접 디그한 뒤 쇄도해 꽂아 넣은 퀵오픈! 김다은의 디그를 뚫고 23:14 세트포인트 눈앞에 다가섭니다."
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "set_no": 2,
+        "code": "SET2_HL5_KIM_HJ_SETPOINT_25_17",
+        "title": "🏆 [2세트 HL5] 김희진 끝내기 킬블록! 25:17 세트 승리",
+        "subtitle": "2세트 25:17 | 이채영 리시브·정지윤 공격 연결 뒤 김희진·메가 블로킹으로 2세트 종료",
+        "attack_team": "HDEC",
+        "sort_order": 4,
+        "phases": [
+            {
+                "name": "김희진·메가 끝내기 2인 블로킹 (25:17)",
+                "dur": 1600,
+                "ball": [
+                    {"from": ["def", 26, 32], "to": ["atk", 85, 72], "h": 22, "delay": 0, "end": 0.5},
+                    {"from": ["atk", 85, 72], "to": ["def", 14, 70], "h": 10, "delay": 0.54, "end": 0.9}
+                ],
+                "moves": [
+                    {"who": "atk.MBB", "to": [85, 72], "delay": 0.2, "end": 0.5, "trail": True},
+                    {"who": "atk.OP", "to": [84, 80], "delay": 0.22, "end": 0.5}
+                ],
+                "focus": "atk.MBB",
+                "tags": ["#2세트승리", "#25대17", "#김희진블로킹3개"],
+                "text": "세트포인트 24:17에서 김다은의 오픈 공격을 김희진이 메가와 함께 완벽히 차단하며 25:17, 2세트도 현대건설이 가져옵니다!"
+            }
+        ]
+    },
+    # 5대 전술 시나리오 (3세트 하이라이트)
+    {
+        "id": 6,
         "set_no": 3,
         "code": "SET3_HL1_BAE_MOVE_ATTACK",
         "title": "⚡ [3세트 HL1] 배유나 전광석화 이동공격 득점 (2:1)",
         "subtitle": "3세트 2:1 | 이영주 완벽 리시브 → 김다인 세트 → 배유나의 특기인 C속공·이동 공격 작렬",
         "attack_team": "HDEC",
-        "sort_order": 0,
+        "sort_order": 5,
         "phases": [
             {
                 "name": "이영주 안정적 리시브 & 김다인 세트",
@@ -275,13 +510,13 @@ scenarios = [
         ]
     },
     {
-        "id": 2,
+        "id": 7,
         "set_no": 3,
         "code": "SET3_HL2_JORDAN_QUICK_14_12",
         "title": "🏐 [3세트 HL2] 조던 강력 퀵오픈 성공 (14:12)",
         "subtitle": "3세트 14:12 | 조던의 과감한 직선 퀵오픈 스파이크로 리드 유지",
         "attack_team": "HDEC",
-        "sort_order": 1,
+        "sort_order": 6,
         "phases": [
             {
                 "name": "조던 안정적 리시브 & 김다인 세트",
@@ -307,13 +542,13 @@ scenarios = [
         ]
     },
     {
-        "id": 3,
+        "id": 8,
         "set_no": 3,
         "code": "SET3_HL3_BAE_BLOCK_REVERSE",
         "title": "🛡️ [3세트 HL3] 배유나 결정적 킬블록 22:21 역전!",
         "subtitle": "3세트 22:21 | 킨델란의 퀵오픈을 완벽하게 차단하며 승부처 리드 탈환",
         "attack_team": "HDEC",
-        "sort_order": 2,
+        "sort_order": 7,
         "phases": [
             {
                 "name": "킨델란 퀵오픈 & 배유나 킬블로킹 폭발",
@@ -333,13 +568,13 @@ scenarios = [
         ]
     },
     {
-        "id": 4,
+        "id": 9,
         "set_no": 3,
         "code": "SET3_HL4_MEGA_DEUCE_25_25",
         "title": "🔥 [3세트 HL4] 메가 폭발적 퀵오픈 & 25:25 듀스 견인!",
         "subtitle": "3세트 25:25 | 24:25 세트포인트 위기에서 메가의 동점 퀵오픈 폭격",
         "attack_team": "HDEC",
-        "sort_order": 3,
+        "sort_order": 8,
         "phases": [
             {
                 "name": "조던 리시브 & 김다인 세트 & 메가 퀵오픈",
@@ -358,13 +593,13 @@ scenarios = [
         ]
     },
     {
-        "id": 5,
+        "id": 10,
         "set_no": 3,
         "code": "SET3_HL5_JORDAN_MATCH_WIN_28_26",
         "title": "🏆 [3세트 HL5] 조던 퀵오픈 대폭발 28:26 매치포인트 3:0 셧아웃 대승!",
         "subtitle": "3세트 28:26 경기종료 | 정윤주 디그 실패 유도하며 3-0 무실세트 완승 확정",
         "attack_team": "HDEC",
-        "sort_order": 4,
+        "sort_order": 9,
         "phases": [
             {
                 "name": "이예림 디그 & 김다인 토스",
@@ -447,7 +682,7 @@ full_data_1122 = {
     },
     "set_lineups": {
         "1": {"HDEC": {"S": 207, "OH1": 202, "OH2": 206, "OP": 201, "MB1": 208, "MB2": 205, "L": 211}, "HKL": {"S": 105, "OH1": 102, "OH2": 103, "OP": 101, "MB1": 104, "MB2": 106, "L": 110}},
-        "2": {"HDEC": {"S": 207, "OH1": 202, "OH2": 206, "OP": 201, "MB1": 208, "MB2": 205, "L": 211}, "HKL": {"S": 114, "OH1": 102, "OH2": 108, "OP": 101, "MB1": 104, "MB2": 106, "L": 110}},
+        "2": {"HDEC": {"S": 207, "OH1": 202, "OH2": 206, "OP": 201, "MB1": 208, "MB2": 205, "L": 211}, "HKL": {"S": 114, "OH1": 102, "OH2": 103, "OP": 101, "MB1": 104, "MB2": 106, "L": 110}},
         "3": {"HDEC": {"S": 207, "OH1": 202, "OH2": 206, "OP": 201, "MB1": 208, "MB2": 204, "L": 211}, "HKL": {"S": 105, "OH1": 102, "OH2": 108, "OP": 101, "MB1": 104, "MB2": 106, "L": 110}}
     },
     "summary": {
@@ -478,7 +713,7 @@ full_data_1122 = {
     "set_stats": [
         {"set_no": 1, "player_id": 201, "att_made": 5, "att_tried": 11, "srv_made": 0, "srv_tried": 3, "blk_made": 1, "blk_tried": 2, "dig_made": 3, "dig_tried": 3, "rcv_made": 0, "rcv_tried": 0, "set_made": 0, "set_tried": 0, "errors": 1, "points": 6, "blk_assist": 0, "comment": "1세트 메가 6득점으로 기선제압"},
         {"set_no": 1, "player_id": 208, "att_made": 1, "att_tried": 1, "srv_made": 1, "srv_tried": 4, "blk_made": 3, "blk_tried": 6, "dig_made": 1, "dig_tried": 1, "rcv_made": 0, "rcv_tried": 0, "set_made": 0, "set_tried": 0, "errors": 0, "points": 5, "blk_assist": 0, "comment": "1세트 배유나 블로킹 3개 작렬"},
-        {"set_no": 2, "player_id": 202, "att_made": 6, "att_tried": 12, "srv_made": 1, "srv_tried": 2, "blk_made": 0, "blk_tried": 2, "dig_made": 1, "dig_tried": 1, "rcv_made": 1, "rcv_tried": 3, "set_made": 1, "set_tried": 1, "errors": 1, "points": 7, "blk_assist": 0, "comment": "2세트 조던 7득점 맹폭격"},
+        *set2_stats,
         {"set_no": 3, "player_id": 201, "att_made": 5, "att_tried": 13, "srv_made": 1, "srv_tried": 5, "blk_made": 1, "blk_tried": 3, "dig_made": 4, "dig_tried": 5, "rcv_made": 0, "rcv_tried": 0, "set_made": 1, "set_tried": 1, "errors": 0, "points": 7, "blk_assist": 0, "comment": "3세트 듀스 접전 속 메가 7득점 대폭발"},
         {"set_no": 3, "player_id": 202, "att_made": 5, "att_tried": 12, "srv_made": 0, "srv_tried": 2, "blk_made": 0, "blk_tried": 2, "dig_made": 2, "dig_tried": 2, "rcv_made": 1, "rcv_tried": 3, "set_made": 0, "set_tried": 1, "errors": 1, "points": 5, "blk_assist": 0, "comment": "3세트 28:26 매치포인트 퀵오픈 결승타"},
         {"set_no": 3, "player_id": 208, "att_made": 1, "att_tried": 1, "srv_made": 0, "srv_tried": 5, "blk_made": 1, "blk_tried": 6, "dig_made": 1, "dig_tried": 2, "rcv_made": 0, "rcv_tried": 1, "set_made": 1, "set_tried": 2, "errors": 1, "points": 2, "blk_assist": 0, "comment": "3세트 22:21 역전 킬블록"},
